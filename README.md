@@ -2,6 +2,13 @@
 
 A private calorie and nutrition diary for Android, in English, German and Romanian. Built with Kotlin, Jetpack Compose and Room. "Happen" is German for a bite.
 
+<img src="docs/screenshots/day.png" width="160" alt="Day screen: 916 kcal left, with the meals below">
+<img src="docs/screenshots/search.png" width="160" alt="Food search with results for lentil">
+<img src="docs/screenshots/nutrients.png" width="160" alt="Nutrients of one day in dark mode">
+<img src="docs/screenshots/trend.png" width="160" alt="Weight trend with a suggested change of plan">
+
+The diary in the screenshots is made up.
+
 - **Works offline:** 7,140 generic foods with 138 nutrients from the German food table BLS 4.0.
 - **Branded products and barcodes** from Open Food Facts, only when asked for.
 - **AI estimates** from a photo or text with your own Claude, OpenAI or Gemini key. You review them before they are saved.
