@@ -226,7 +226,7 @@
     <string name="adds_to">Se va adăuga la: %1$s</string>
     <string name="yes">Da</string>
     <string name="supplements">Suplimente</string>
-    <string name="supplements_hint">Ține evidența vitaminelor, mineralelor și a altor suplimente. Se adună la nutrienții tăi.</string>
+    <string name="supplements_hint">Ține evidența vitaminelor, mineralelor și a altor suplimente. Se adună la nutrienții tăi. Cu propriul acces la AI, ajung câteva poze ale etichetei.</string>
     <string name="supplements_not">Nu pentru medicamente. Adaugă pudra proteică drept aliment, ca să se numere caloriile.</string>
     <string name="add_supplement">Adaugă supliment</string>
     <string name="edit_supplement">Modifică suplimentul</string>
@@ -248,12 +248,13 @@
     <string name="change_unit">Schimbă unitatea</string>
     <string name="substance_name">Nume, de exemplu zinc</string>
     <string name="use_name">Adaugă „%1$s”</string>
-    <string name="read_label">Citește eticheta dintr-o poză</string>
-    <string name="read_label_no_key">Opțional. Ai nevoie de propriul acces la AI, pe care îl poți adăuga în Setări. Poți oricând să introduci tu cantitățile.</string>
+    <string name="read_label">Citește eticheta din poze</string>
+    <string name="read_label_no_key">Fotografiază eticheta, iar un AI completează numele și toate cantitățile. Este opțional. Ai nevoie de propriul acces la Claude, OpenAI sau Gemini.</string>
     <string name="read_label_now">Citește eticheta</string>
     <string name="reading_label">Se citește…</string>
-    <string name="label_photo">Poza etichetei</string>
-    <string name="label_sent_to">Poza ajunge la %1$s și nicăieri altundeva.</string>
+    <string name="label_photo">Poza %1$d a etichetei</string>
+    <string name="label_photos_hint">Cel mult %1$d poze ale aceluiași ambalaj, de exemplu fața și tabelul de pe spate. AI-ul completează numele și toate cantitățile.</string>
+    <string name="label_sent_to">Pozele tale ajung la %1$s și nicăieri altundeva.</string>
     <string name="check_label">Compară fiecare cantitate cu eticheta înainte de a salva.</string>
     <string name="no_label_seen">Nu s-a putut citi nicio cantitate. Încearcă o poză mai clară a tabelului.</string>
     <string name="unit_iu">UI</string>

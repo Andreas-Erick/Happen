@@ -227,7 +227,7 @@
     <string name="adds_to">Will be added to: %1$s</string>
     <string name="yes">Yes</string>
     <string name="supplements">Supplements</string>
-    <string name="supplements_hint">Keep track of vitamins, minerals and other supplements. They count towards your nutrients.</string>
+    <string name="supplements_hint">Keep track of vitamins, minerals and other supplements. They count towards your nutrients. With your own AI access, photos of the label are enough.</string>
     <string name="supplements_not">Not for medicines. Add protein powder as a food, so its calories count.</string>
     <string name="add_supplement">Add supplement</string>
     <string name="edit_supplement">Edit supplement</string>
@@ -249,12 +249,13 @@
     <string name="change_unit">Change unit</string>
     <string name="substance_name">Name, for example zinc</string>
     <string name="use_name">Add “%1$s”</string>
-    <string name="read_label">Read the label from a photo</string>
-    <string name="read_label_no_key">Optional. For this you need your own AI access, which you can add in Settings. You can always type the amounts.</string>
+    <string name="read_label">Read the label from photos</string>
+    <string name="read_label_no_key">Take photos of the label, and an AI fills in the name and all amounts. This is optional. For this you need your own access to Claude, OpenAI or Gemini.</string>
     <string name="read_label_now">Read label</string>
     <string name="reading_label">Reading…</string>
-    <string name="label_photo">Photo of the label</string>
-    <string name="label_sent_to">Your photo goes to %1$s, and nowhere else.</string>
+    <string name="label_photo">Label photo %1$d</string>
+    <string name="label_photos_hint">Up to %1$d photos of the same pack, for example the front and the table on the back. The AI fills in the name and all amounts.</string>
+    <string name="label_sent_to">Your photos go to %1$s, and nowhere else.</string>
     <string name="check_label">Compare every amount with the label before you save.</string>
     <string name="no_label_seen">No amounts could be read. Try a sharper photo of the table.</string>
     <string name="unit_iu">IU</string>

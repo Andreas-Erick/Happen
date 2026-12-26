@@ -226,7 +226,7 @@
     <string name="adds_to">Wird eingetragen für: %1$s</string>
     <string name="yes">Ja</string>
     <string name="supplements">Nahrungsergänzung</string>
-    <string name="supplements_hint">Behalte Vitamine, Mineralstoffe und andere Ergänzungsmittel im Blick. Sie zählen zu deinen Nährstoffen.</string>
+    <string name="supplements_hint">Behalte Vitamine, Mineralstoffe und andere Ergänzungsmittel im Blick. Sie zählen zu deinen Nährstoffen. Mit eigenem KI-Zugang reichen Fotos vom Etikett.</string>
     <string name="supplements_not">Nicht für Medikamente. Lege Eiweißpulver als Lebensmittel an, damit die Kalorien zählen.</string>
     <string name="add_supplement">Mittel hinzufügen</string>
     <string name="edit_supplement">Mittel bearbeiten</string>
@@ -248,12 +248,13 @@
     <string name="change_unit">Einheit ändern</string>
     <string name="substance_name">Name, zum Beispiel Zink</string>
     <string name="use_name">„%1$s“ hinzufügen</string>
-    <string name="read_label">Etikett aus Foto lesen</string>
-    <string name="read_label_no_key">Freiwillig. Dafür brauchst du einen eigenen KI-Zugang, den du in den Einstellungen anlegen kannst. Eintippen geht immer.</string>
+    <string name="read_label">Etikett aus Fotos lesen</string>
+    <string name="read_label_no_key">Fotografiere das Etikett, und eine KI trägt den Namen und alle Mengen ein. Das ist freiwillig. Dafür brauchst du einen eigenen Zugang zu Claude, OpenAI oder Gemini.</string>
     <string name="read_label_now">Etikett lesen</string>
     <string name="reading_label">Wird gelesen…</string>
-    <string name="label_photo">Foto des Etiketts</string>
-    <string name="label_sent_to">Dein Foto geht an %1$s und sonst nirgendwohin.</string>
+    <string name="label_photo">Etikettfoto %1$d</string>
+    <string name="label_photos_hint">Bis zu %1$d Fotos derselben Packung, zum Beispiel die Vorderseite und die Tabelle auf der Rückseite. Die KI trägt den Namen und alle Mengen ein.</string>
+    <string name="label_sent_to">Deine Fotos gehen an %1$s und sonst nirgendwohin.</string>
     <string name="check_label">Vergleiche jede Menge mit dem Etikett, bevor du speicherst.</string>
     <string name="no_label_seen">Es konnten keine Mengen gelesen werden. Versuche ein schärferes Foto der Tabelle.</string>
     <string name="unit_iu">IE</string>

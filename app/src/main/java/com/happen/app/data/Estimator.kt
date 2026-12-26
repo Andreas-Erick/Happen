@@ -63,6 +63,7 @@ object Estimator {
     val LABEL = Task(
         "supplement_label",
         "You read the label of a dietary supplement. Copy only what is printed, never guess or add from memory. " +
+            "Several photos show different sides or close-ups of the same pack: combine them and list each substance once. " +
             "product_name is the name on the pack. unit is what a dose is counted in. stated_for_units is the number of these units " +
             "the printed amounts are for, for example 2 when the table says 'per 2 capsules'. List every substance with an amount, " +
             "without energy, macronutrients and percentages. When the amount of the substance itself and of its compound are both " +
@@ -72,7 +73,7 @@ object Estimator {
             "VITAMIN_E, vitamin D without a form is VITAMIN_D3 and vitamin K without a form is VITAMIN_K1. Use OTHER for substances " +
             "that are not in the list. name is always the name as printed. BILLION is for bacterial cultures in billions. " +
             "If there is no readable supplement label, return an empty list of amounts.",
-        "Read the supplement label in this photo.",
+        "Read the supplement label.",
         objectOf(
             "product_name" to text, "unit" to oneOf(DoseUnit.entries.map { it.name }), "stated_for_units" to number,
             "amounts" to listOfObjects(
@@ -86,7 +87,8 @@ object Estimator {
 
     class Request(val url: String, val headers: Map<String, String>, val body: JsonObject)
 
-    fun request(provider: Provider, model: AiModel, key: String, description: String, jpegBase64: String?, task: Task = MEAL): Request {
+    /** [photos] are JPEGs in Base64. */
+    fun request(provider: Provider, model: AiModel, key: String, description: String, photos: List<String>, task: Task = MEAL): Request {
         val text = description.ifBlank { task.defaultText }
         return when (provider) {
             Provider.CLAUDE -> Request(
@@ -106,12 +108,12 @@ object Estimator {
                         addJsonObject {
                             put("role", "user")
                             putJsonArray("content") {
-                                if (jpegBase64 != null) addJsonObject {
+                                photos.forEach { photo -> addJsonObject {
                                     put("type", "image")
                                     putJsonObject("source") {
-                                        put("type", "base64"); put("media_type", "image/jpeg"); put("data", jpegBase64)
+                                        put("type", "base64"); put("media_type", "image/jpeg"); put("data", photo)
                                     }
-                                }
+                                } }
                                 addJsonObject { put("type", "text"); put("text", text) }
                             }
                         }
@@ -129,9 +131,9 @@ object Estimator {
                         addJsonObject {
                             put("role", "user")
                             putJsonArray("content") {
-                                if (jpegBase64 != null) addJsonObject {
-                                    put("type", "input_image"); put("image_url", "data:image/jpeg;base64,$jpegBase64")
-                                }
+                                photos.forEach { photo -> addJsonObject {
+                                    put("type", "input_image"); put("image_url", "data:image/jpeg;base64,$photo")
+                                } }
                                 addJsonObject { put("type", "input_text"); put("text", text) }
                             }
                         }
@@ -152,9 +154,9 @@ object Estimator {
                         addJsonObject {
                             put("role", "user")
                             putJsonArray("parts") {
-                                if (jpegBase64 != null) addJsonObject {
-                                    putJsonObject("inlineData") { put("mimeType", "image/jpeg"); put("data", jpegBase64) }
-                                }
+                                photos.forEach { photo -> addJsonObject {
+                                    putJsonObject("inlineData") { put("mimeType", "image/jpeg"); put("data", photo) }
+                                } }
                                 addJsonObject { put("text", text) }
                             }
                         }
@@ -170,10 +172,10 @@ object Estimator {
     }
 
     suspend fun estimate(provider: Provider, model: AiModel, key: String, description: String, jpegBase64: String?): List<EstimatedFood> =
-        withContext(Dispatchers.Default) { parse(provider, send(request(provider, model, key, description, jpegBase64))) }
+        withContext(Dispatchers.Default) { parse(provider, send(request(provider, model, key, description, listOfNotNull(jpegBase64)))) }
 
-    suspend fun readLabel(provider: Provider, model: AiModel, key: String, jpegBase64: String): Supplement? =
-        withContext(Dispatchers.Default) { parseLabel(provider, send(request(provider, model, key, "", jpegBase64, LABEL))) }
+    suspend fun readLabel(provider: Provider, model: AiModel, key: String, photos: List<String>): Supplement? =
+        withContext(Dispatchers.Default) { parseLabel(provider, send(request(provider, model, key, "", photos, LABEL))) }
 
     private suspend fun send(r: Request): HttpReply =
         try {

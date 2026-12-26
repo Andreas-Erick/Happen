@@ -194,9 +194,9 @@ class HappenViewModel @JvmOverloads constructor(
     /** A label still being read belongs to the form it was asked from, not to the next one. */
     fun forgetLabel() { labelRound++; readLabel.value = null; estimateMessage.value = null }
 
-    fun requestLabel(provider: Provider, photo: () -> String) = ask(provider, "ai.label") { key, model ->
+    fun requestLabel(provider: Provider, photos: () -> List<String>) = ask(provider, "ai.label") { key, model ->
         val round = labelRound
-        val found = Estimator.readLabel(provider, model, key, withContext(Dispatchers.Default) { photo() })
+        val found = Estimator.readLabel(provider, model, key, withContext(Dispatchers.Default) { photos() })
         if (round != labelRound) null else if (found == null) R.string.no_label_seen else { readLabel.value = found; null }
     }
 

@@ -47,10 +47,16 @@ class EstimatorTest {
         assertEquals(listOf(StatedAmount(null, "Zinc", 10f, LabelUnit.IU), StatedAmount(Substance.IRON, "", 14f, LabelUnit.MG)), s.amounts)
     }
     @Test fun aLabelRequestAsksForTheLabelAndNotForAMeal() = Provider.entries.forEach {
-        val r = Estimator.request(it, AiModels.DEFAULTS.getValue(it), "sk-1", "", "QUJD", Estimator.LABEL)
+        val r = Estimator.request(it, AiModels.DEFAULTS.getValue(it), "sk-1", "", listOf("QUJD"), Estimator.LABEL)
         val body = r.body.toString()
         assertTrue("$it photo", "QUJD" in body); assertTrue("$it schema", "stated_for_units" in body); assertTrue("$it text", Estimator.LABEL.defaultText in body)
         assertFalse("$it asks for a meal", "kcal_per_100g" in body); assertFalse("$it key", "sk-1" in body)
+    }
+    @Test fun aLabelRequestCarriesEveryPhotoInOrder() = Provider.entries.forEach {
+        val body = Estimator.request(it, AiModels.DEFAULTS.getValue(it), "sk-1", "", listOf("FRONT", "BACK", "SIDE"), Estimator.LABEL).body.toString()
+        assertEquals("$it", listOf("FRONT", "BACK", "SIDE"), Regex("FRONT|BACK|SIDE").findAll(body).map { m -> m.value }.toList())
+        assertEquals("$it", 3, Regex("image/jpeg").findAll(body).count())
+        assertTrue("$it photos before text", body.indexOf("SIDE") < body.indexOf(Estimator.LABEL.defaultText))
     }
     @Test fun reportsRefusals() {
         assertEquals(EstimateProblem.REFUSED, problem(Provider.CLAUDE, 200, """{"stop_reason":"refusal","content":[]}"""))
@@ -83,7 +89,7 @@ class EstimatorTest {
         assertFalse(Estimator.plausible(kcal(100f), Amounts.of(emptyMap())))
     }
     @Test fun keyNeverGoesIntoUrlOrBody() = Provider.entries.forEach {
-        val r = Estimator.request(it, AiModels.DEFAULTS.getValue(it), "SECRET", "Pizza", null)
+        val r = Estimator.request(it, AiModels.DEFAULTS.getValue(it), "SECRET", "Pizza", emptyList())
         assertFalse(r.url.contains("SECRET")); assertFalse(r.body.toString().contains("SECRET"))
     }
     @Test fun macrosGoToTheirOwnNutrients() {
@@ -92,12 +98,12 @@ class EstimatorTest {
         assertEquals(listOf(2.7f, 28f, 0.3f), listOf(Nutrient.PROTEIN, Nutrient.CARBS, Nutrient.FAT).map { food.per100[it] })
     }
     @Test fun everyRequestCarriesModelPhotoTextAndKey() = Provider.entries.forEach {
-        val r = Estimator.request(it, AiModel("MODEL", "M"), "SECRET", "Pizza", "PHOTO")
+        val r = Estimator.request(it, AiModel("MODEL", "M"), "SECRET", "Pizza", listOf("PHOTO"))
         val body = r.body.toString()
         assertTrue("$it model", "MODEL" in r.url + body)
         assertTrue("$it photo", "PHOTO" in body); assertTrue("$it text", "\"Pizza\"" in body); assertTrue("$it schema", "carbs_per_100g" in body)
         assertTrue("$it key", r.headers.values.any { v -> "SECRET" in v })
-        assertFalse("$it sends a photo that is not there", "image/jpeg" in Estimator.request(it, AiModel("MODEL", "M"), "SECRET", "Pizza", null).body.toString())
+        assertFalse("$it sends a photo that is not there", "image/jpeg" in Estimator.request(it, AiModel("MODEL", "M"), "SECRET", "Pizza", emptyList()).body.toString())
     }
     @Test fun everyErrorHasItsOwnExplanation() {
         fun problem(status: Int, body: String = "{}") = assertThrows(EstimateException::class.java) { Estimator.checked(HttpReply(status, body)) }.problem
@@ -123,7 +129,7 @@ class EstimatorTest {
         assertEquals(200, food.nameDe.length); assertNull(food.per100[Nutrient.PROTEIN]); assertEquals(100f, food.per100[Nutrient.FAT])
     }
     @Test fun aModelNameCannotChangeTheAddress() {
-        val url = Estimator.request(Provider.GEMINI, AiModel("../../v1/files?x=1#", "M"), "SECRET", "Pizza", null).url
+        val url = Estimator.request(Provider.GEMINI, AiModel("../../v1/files?x=1#", "M"), "SECRET", "Pizza", emptyList()).url
         assertEquals("https://generativelanguage.googleapis.com/v1beta/models/..%2F..%2Fv1%2Ffiles%3Fx%3D1%23:generateContent", url)
     }
 }

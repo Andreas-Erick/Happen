@@ -329,12 +329,14 @@ private fun LabelReader(vm: HappenViewModel, onSettings: () -> Unit) = Card {
         OutlinedButton(onSettings) { Text(stringResource(R.string.open_settings)) }
         return@Card
     }
-    val input = rememberPhotoInput(vm)
+    val input = rememberPhotoInput(vm, LABEL_PHOTOS, LABEL_EDGE)
     val busy by vm.estimating.collectAsState()
     val message by vm.estimateMessage.collectAsState()
-    PhotoChoice(input, stringResource(R.string.label_photo))
-    input.photo?.let { photo ->
-        Button({ vm.requestLabel(provider) { photo.toJpegBase64() } }, Modifier.padding(top = 8.dp), enabled = !busy && !input.loading) {
+    Muted(stringResource(R.string.label_photos_hint, LABEL_PHOTOS), Modifier.padding(vertical = 6.dp))
+    PhotoStrip(input)
+    val photos = input.photos
+    if (photos.isNotEmpty()) {
+        Button({ vm.requestLabel(provider) { photos.map { it.toJpegBase64() } } }, Modifier.padding(top = 8.dp), enabled = !busy && !input.loading) {
             Text(stringResource(if (busy) R.string.reading_label else R.string.read_label_now))
         }
     }

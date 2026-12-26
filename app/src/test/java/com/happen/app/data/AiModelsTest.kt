@@ -55,9 +55,9 @@ class AiModelsTest {
         assertTrue(r.chosenIsGone); assertEquals(default.id, r.settings.model(Provider.OPENAI).id)
     }
     @Test fun optionalClaudeSettingsAreOnlySentWhereSupported() {
-        val known = Estimator.request(Provider.CLAUDE, AiModels.DEFAULTS.getValue(Provider.CLAUDE), "k", "x", null)
+        val known = Estimator.request(Provider.CLAUDE, AiModels.DEFAULTS.getValue(Provider.CLAUDE), "k", "x", emptyList())
         assertTrue("fallbacks" in known.body); assertTrue("effort" in known.body["output_config"]!!.jsonObject)
-        val new = Estimator.request(Provider.CLAUDE, model("claude-new"), "k", "x", null)
+        val new = Estimator.request(Provider.CLAUDE, model("claude-new"), "k", "x", emptyList())
         assertFalse("fallbacks" in new.body); assertFalse("anthropic-beta" in new.headers); assertFalse("effort" in new.body["output_config"]!!.jsonObject)
     }
     @Test fun aMissingModelIsExplained() = assertEquals(
