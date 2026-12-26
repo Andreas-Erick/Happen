@@ -4,7 +4,8 @@ A private calorie and nutrition diary for Android, in English, German and Romani
 
 - **Works offline:** 7,140 generic foods with 138 nutrients from the German food table BLS 4.0.
 - **Branded products and barcodes** from Open Food Facts, only when asked for.
-- **AI estimates** from a photo or text, and supplement labels, with your own Claude, OpenAI or Gemini key. You review them before they are saved.
+- **AI estimates** from a photo or text with your own Claude, OpenAI or Gemini key. You review them before they are saved.
+- **Supplement labels** are read the same way, from up to four photos of a pack.
 - **Supplements** count towards the nutrients.
 - **Weight goals** can have a date. Suggestions only apply when accepted.
 
@@ -64,11 +65,31 @@ The database has version 2. Every new version needs a migration, which `Migratio
 </details>
 
 <details>
+<summary>Publishing a release</summary>
+
+1. Raise `versionCode` and `versionName` in `app/build.gradle.kts`.
+2. Run the emulator tests. The workflow only runs the unit tests and lint.
+3. Push a tag with the same version, for example `v1.4.0`.
+
+`.github/workflows/release.yml` then tests, builds and publishes the APK. It needs the signing key once, as the repository secret `KEYSTORE_BASE64`. In PowerShell:
+
+```powershell
+$key = "$HOME\.android\debug.keystore"
+$bytes = [IO.File]::ReadAllBytes($key)
+[Convert]::ToBase64String($bytes) |
+  gh secret set KEYSTORE_BASE64 -R Andreas-Erick/Happen
+```
+
+A fork needs its own key and its own `CERTIFICATE` value in the workflow.
+
+</details>
+
+<details>
 <summary>Error log</summary>
 
 Errors are kept in a small log on the phone that is only shared from Settings. It must never contain keys, food names, weights or replies; see `data/ErrorLog.kt`.
 
-Its line numbers only make sense with the `mapping.txt` of the same build. Keep that file for every version you install, as `mappings/<version>.zip`, and decode a log with `retrace` from the Android command-line tools.
+Its line numbers only make sense with the `mapping.txt` of the same build. Each release has it as `Happen-<version>-mapping.zip`. For builds of your own, keep it yourself. Decode a log with `retrace` from the Android command-line tools.
 
 </details>
 
@@ -83,9 +104,13 @@ Its line numbers only make sense with the `mapping.txt` of the same build. Keep 
 
 ## Data sources
 
-- Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0. DOI 10.25826/Data20251217-134202-0, CC BY 4.0
+- Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0. DOI 10.25826/Data20251217-134202-0, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Converted to a database; trace amounts are stored as 0.
 - Open Food Facts, ODbL
 - EFSA, Dietary Reference Values for nutrients, summary report (2017)
 - EFSA, Overview on Tolerable Upper Intake Levels, version 11 (2025)
 - Wikidata, CC0 (Romanian food names)
 - Hall et al., The Lancet 2011;378:826–837 (weight model)
+
+## License
+
+The code is under the [MIT License](LICENSE). The bundled BLS data stays under CC BY 4.0.
