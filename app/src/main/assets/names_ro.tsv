@@ -1,0 +1,1310 @@
+B511000	Chiflă	chifle
+B511100	Chiflă	chifle
+B511200	Chiflă	chifle
+B515500	Chiflă	chifle
+B516000	Chiflă	chifle
+B516300	Chiflă	chifle
+B516400	Chiflă	chifle
+B516500	Chiflă	chifle
+B516700	Chiflă	chifle
+B517700	Chiflă	chifle
+B821000	Pesmet
+C111000	Grâu
+C111032	Grâu
+C111062	Grâu
+C111082	Grâu
+C118000	Quinoa
+C118032	Quinoa
+C121000	Secară
+C121032	Secară
+C130032	Ovăz
+C131000	Ovăz
+C133000	Ovăz	fulgi de ovăz
+C133032	Ovăz	fulgi de ovăz
+C141000	Orz
+C141032	Orz
+C219200	Grâu dur
+C219232	Grâu dur
+C236000	Spelta	alac
+C236032	Spelta	alac
+C320032	Hrișcă
+C322000	Hrișcă
+C332000	Mei
+C334032	Mei
+C341000	Porumb
+C341032	Porumb
+C341162	Porumb
+C350042	Orez
+C350222	Orez
+C351000	Orez
+C351032	Orez
+C351082	Orez
+C352000	Orez
+C352032	Orez
+C352082	Orez
+C359000	Orez
+C359032	Orez
+C359042	Orez
+C359082	Orez
+C512000	Müsli	musli
+C518000	Floricele de porumb	popcorn
+C519000	Floricele de porumb	popcorn
+C526000	Mămăligă	polenta
+C526062	Mămăligă	polenta
+C526082	Mămăligă	polenta
+C533000	Floricele de porumb	popcorn
+D072000	Foitaj
+D072062	Foitaj
+D490300	Foitaj
+D610200	Bezea	bezele
+D617000	Vafă	vafe	gofră
+D621000	Vafă	vafe	gofră
+D702000	Baclava
+D741000	Gogoașă	gogoși
+D741600	Gogoașă	gogoși
+D771600	Croasant	croissant
+D771700	Croasant	croissant
+D771800	Croasant	croissant
+E107122	Ou	ouă
+E108122	Albuș
+E111100	Ou	ouă
+E111132	Ou	ouă
+E111162	Ou	ouă
+E111182	Ou	ouă
+E112100	Gălbenuș
+E112132	Gălbenuș
+E112162	Gălbenuș
+E112182	Gălbenuș
+E112400	Gălbenuș
+E113100	Albuș
+E113132	Albuș
+E113162	Albuș
+E113182	Albuș
+E113400	Albuș
+E401000	Paste	paste făinoase
+E401032	Paste	paste făinoase
+E401062	Paste	paste făinoase
+E401082	Paste	paste făinoase
+E430062	Paste	paste făinoase
+E430082	Paste	paste făinoase
+E432000	Paste	paste făinoase
+E432032	Paste	paste făinoase
+E438000	Paste	paste făinoase
+E438032	Paste	paste făinoase
+E438062	Paste	paste făinoase
+E438082	Paste	paste făinoase
+F081100	Revent	rubarbă
+F081902	Revent	rubarbă
+F083902	Revent	rubarbă
+F110100	Măr	mere
+F110152	Măr	mere
+F110400	Măr	mere
+F119902	Măr	mere
+F120100	Măr	mere
+F120152	Măr	mere
+F120400	Măr	mere
+F130100	Pară	pere
+F130152	Pară	pere
+F130400	Pară	pere
+F130902	Pară	pere
+F131902	Pară	pere
+F140100	Gutuie
+F140132	Gutuie
+F140152	Gutuie
+F201100	Caisă	caise
+F201152	Caisă	caise
+F201400	Caisă	caise
+F201902	Caisă	caise
+F203100	Piersică	piersici
+F203152	Piersică	piersici
+F203400	Piersică	piersici
+F203902	Piersică	piersici
+F208902	Piersică	piersici
+F210902	Cireașă	cireșe
+F211100	Cireașă	cireșe
+F211152	Cireașă	cireșe
+F211400	Cireașă	cireșe
+F211902	Cireașă	cireșe
+F212100	Vișină	vișine
+F212152	Vișină	vișine
+F212902	Vișină	vișine
+F213902	Vișină	vișine
+F220100	Prună	prune
+F220152	Prună	prune
+F220400	Prună	prune
+F220902	Prună	prune
+F22A902	Prună	prune
+F2C1902	Caisă	caise
+F301100	Căpșună	căpșuni	căpșune
+F301152	Căpșună	căpșuni	căpșune
+F301400	Căpșună	căpșuni	căpșune
+F301902	Căpșună	căpșuni	căpșune
+F302100	Zmeură
+F302152	Zmeură
+F302400	Zmeură
+F302902	Zmeură
+F303100	Mură	mure
+F303152	Mură	mure
+F303400	Mură	mure
+F303902	Mură	mure
+F304100	Afină	afine
+F304152	Afină	afine
+F304902	Afină	afine
+F305100	Agrișă	agrișe
+F305152	Agrișă	agrișe
+F305902	Agrișă	agrișe
+F310100	Strugure	struguri
+F311100	Strugure	struguri
+F312100	Strugure	struguri
+F313902	Strugure	struguri
+F321100	Coacăze roșii	coacăză
+F321152	Coacăze roșii	coacăză
+F321902	Coacăze roșii	coacăză
+F323100	Coacăze negre	coacăză
+F323152	Coacăze negre	coacăză
+F323902	Coacăze negre	coacăză
+F324902	Coacăze roșii	coacăză
+F340902	Căpșună	căpșuni	căpșune
+F3A3902	Mură	mure
+F3B2902	Zmeură
+F3B4902	Afină	afine
+F3B5902	Agrișă	agrișe
+F401100	Merișor	merișoare
+F401902	Merișor	merișoare
+F402100	Măceș	măceșe
+F501100	Ananas
+F501152	Ananas
+F501400	Ananas
+F501902	Ananas
+F502100	Avocado
+F503100	Banană	banane
+F503400	Banană	banane
+F504100	Curmală	curmale
+F504400	Curmală	curmale
+F505100	Smochină	smochine
+F505400	Smochină	smochine
+F505902	Smochină	smochine
+F506100	Rodie	rodii
+F507100	Hurma	kaki
+F511100	Acerola
+F514100	Kiwi
+F514152	Kiwi
+F516100	Mango
+F516400	Mango
+F516902	Mango
+F517100	Papaya
+F517400	Papaya
+F517902	Papaya
+F533100	Pepene galben
+F535100	Pepene verde
+F591902	Ananas
+F601100	Lămâie	lămâi
+F601600	Suc de lămâie
+F602100	Lămâie verde	lime
+F603100	Portocală	portocale
+F604100	Grepfrut	grapefruit
+F604600	Suc de grepfrut
+F605100	Pomelo
+F606100	Mandarină	mandarine
+F606902	Mandarină	mandarine
+F613100	Kumquat
+F640902	Mandarină	mandarine
+F840100	Stafidă	stafide
+G012902	Caper	capere
+G061000	Busuioc
+G081100	Arpagic
+G081400	Arpagic
+G105100	Salată verde
+G130100	Rucola
+G210132	Spanac
+G210232	Spanac
+G210252	Spanac
+G210262	Spanac
+G210282	Spanac
+G210902	Spanac
+G211100	Spanac
+G211152	Spanac
+G211162	Spanac
+G211182	Spanac
+G211200	Spanac
+G220100	Țelină	apio
+G220132	Țelină	apio
+G220142	Țelină	apio
+G220152	Țelină	apio
+G220162	Țelină	apio
+G221182	Țelină	apio
+G230100	Mangold	sfeclă elvețiană
+G230132	Mangold	sfeclă elvețiană
+G230142	Mangold	sfeclă elvețiană
+G230152	Mangold	sfeclă elvețiană
+G230162	Mangold	sfeclă elvețiană
+G230182	Mangold	sfeclă elvețiană
+G250100	Pătrunjel
+G250200	Pătrunjel
+G250400	Pătrunjel
+G261100	Urzică	urzici
+G261132	Urzică	urzici
+G261152	Urzică	urzici
+G280100	Creson
+G311100	Conopidă
+G311132	Conopidă
+G311142	Conopidă
+G311152	Conopidă
+G311162	Conopidă
+G311182	Conopidă
+G311200	Conopidă
+G311232	Conopidă
+G311242	Conopidă
+G311252	Conopidă
+G311262	Conopidă
+G311282	Conopidă
+G311802	Conopidă
+G312100	Broccoli
+G312132	Broccoli
+G312152	Broccoli
+G312162	Broccoli
+G312182	Broccoli
+G312200	Broccoli
+G312232	Broccoli
+G312252	Broccoli
+G312262	Broccoli
+G312282	Broccoli
+G331100	Gulie	gulii
+G331132	Gulie	gulii
+G331152	Gulie	gulii
+G331162	Gulie	gulii
+G331182	Gulie	gulii
+G331902	Gulie	gulii
+G332100	Varză de Bruxelles
+G332132	Varză de Bruxelles
+G332152	Varză de Bruxelles
+G332162	Varză de Bruxelles
+G332182	Varză de Bruxelles
+G332200	Varză de Bruxelles
+G332232	Varză de Bruxelles
+G332252	Varză de Bruxelles
+G332262	Varză de Bruxelles
+G332902	Varză de Bruxelles
+G341100	Varză roșie
+G341132	Varză roșie
+G341142	Varză roșie
+G341152	Varză roșie
+G341162	Varză roșie
+G341182	Varză roșie
+G342100	Varză albă	varză
+G342132	Varză albă	varză
+G342142	Varză albă	varză
+G342152	Varză albă	varză
+G342162	Varză albă	varză
+G342182	Varză albă	varză
+G343100	Varză creață
+G343132	Varză creață
+G343142	Varză creață
+G343152	Varză creață
+G343162	Varză creață
+G343182	Varză creață
+G343902	Varză creață
+G345032	Varză murată
+G345042	Varză murată
+G345062	Varză murată
+G345082	Varză murată
+G345100	Varză murată
+G345152	Varză murată
+G345902	Varză murată
+G410100	Anghinare
+G410132	Anghinare
+G410902	Anghinare
+G450100	Sparanghel
+G450132	Sparanghel
+G450142	Sparanghel
+G450152	Sparanghel
+G450162	Sparanghel
+G450200	Sparanghel
+G450232	Sparanghel
+G450242	Sparanghel
+G450252	Sparanghel
+G450262	Sparanghel
+G450282	Sparanghel
+G450902	Sparanghel
+G451082	Sparanghel
+G470042	Praz
+G470100	Praz
+G470132	Praz
+G470152	Praz
+G470162	Praz
+G470182	Praz
+G470200	Praz
+G470232	Praz
+G470242	Praz
+G470252	Praz
+G470262	Praz
+G470282	Praz
+G480072	Ceapă
+G480100	Ceapă
+G480132	Ceapă
+G480142	Ceapă
+G480152	Ceapă
+G480162	Ceapă
+G480182	Ceapă
+G480200	Ceapă
+G480232	Ceapă
+G480242	Ceapă
+G480252	Ceapă
+G480262	Ceapă
+G480282	Ceapă
+G480400	Ceapă
+G485082	Hașmă
+G485100	Hașmă
+G485132	Hașmă
+G485142	Hașmă
+G485152	Hașmă
+G490042	Usturoi
+G490100	Usturoi
+G490132	Usturoi
+G490152	Usturoi
+G490162	Usturoi
+G490182	Usturoi
+G490200	Usturoi
+G490232	Usturoi
+G490242	Usturoi
+G490252	Usturoi
+G490262	Usturoi
+G490282	Usturoi
+G490400	Usturoi
+G491802	Usturoi
+G492100	Leurdă
+G510100	Vânătă	vinete
+G510132	Vânătă	vinete
+G510142	Vânătă	vinete
+G510152	Vânătă	vinete
+G510162	Vânătă	vinete
+G510172	Vânătă	vinete
+G510182	Vânătă	vinete
+G520042	Castravete	castraveți
+G520062	Castravete	castraveți
+G520100	Castravete	castraveți
+G520132	Castravete	castraveți
+G520152	Castravete	castraveți
+G520182	Castravete	castraveți
+G530100	Bamă	bame
+G530132	Bamă	bame
+G530142	Bamă	bame
+G530152	Bamă	bame
+G530902	Bamă	bame
+G541032	Ardei gras	ardei
+G541042	Ardei gras	ardei
+G541072	Ardei gras	ardei
+G541082	Ardei gras	ardei
+G541100	Ardei gras	ardei
+G541152	Ardei gras	ardei
+G541162	Ardei gras	ardei
+G542042	Ardei gras	ardei
+G542100	Ardei gras	ardei
+G542132	Ardei gras	ardei
+G542152	Ardei gras	ardei
+G542162	Ardei gras	ardei
+G542172	Ardei gras	ardei
+G542182	Ardei gras	ardei
+G543032	Ardei gras	ardei
+G543042	Ardei gras	ardei
+G543072	Ardei gras	ardei
+G543082	Ardei gras	ardei
+G543100	Ardei gras	ardei
+G543152	Ardei gras	ardei
+G543162	Ardei gras	ardei
+G543802	Ardei gras	ardei
+G550802	Ardei iute
+G553100	Ardei iute
+G553132	Ardei iute
+G553152	Ardei iute
+G553182	Ardei iute
+G554100	Ardei iute
+G554132	Ardei iute
+G554152	Ardei iute
+G554182	Ardei iute
+G560142	Roșie	roșii	tomate
+G560400	Roșie	roșii	tomate
+G560900	Roșie	roșii	tomate
+G561072	Roșie	roșii	tomate
+G561082	Roșie	roșii	tomate
+G561100	Roșie	roșii	tomate
+G561132	Roșie	roșii	tomate
+G561152	Roșie	roșii	tomate
+G561162	Roșie	roșii	tomate
+G561802	Roșie	roșii	tomate
+G568900	Roșie	roșii	tomate
+G570100	Porumb	porumb dulce
+G570132	Porumb	porumb dulce
+G570162	Porumb	porumb dulce
+G570172	Porumb	porumb dulce
+G570182	Porumb	porumb dulce
+G570200	Porumb	porumb dulce
+G570232	Porumb	porumb dulce
+G570262	Porumb	porumb dulce
+G570272	Porumb	porumb dulce
+G570282	Porumb	porumb dulce
+G570802	Porumb	porumb dulce
+G570902	Porumb	porumb dulce
+G581100	Dovleac
+G581132	Dovleac
+G581142	Dovleac
+G581152	Dovleac
+G581162	Dovleac
+G581182	Dovleac
+G581802	Dovleac
+G582100	Dovlecel	dovlecei
+G582132	Dovlecel	dovlecei
+G582142	Dovlecel	dovlecei
+G582152	Dovlecel	dovlecei
+G582162	Dovlecel	dovlecei
+G582172	Dovlecel	dovlecei
+G582182	Dovlecel	dovlecei
+G582802	Dovlecel	dovlecei
+G613100	Sfeclă roșie	sfeclă
+G613132	Sfeclă roșie	sfeclă
+G613152	Sfeclă roșie	sfeclă
+G613802	Sfeclă roșie	sfeclă
+G620100	Morcov	morcovi
+G620132	Morcov	morcovi
+G620142	Morcov	morcovi
+G620152	Morcov	morcovi
+G620162	Morcov	morcovi
+G620182	Morcov	morcovi
+G620200	Morcov	morcovi
+G620232	Morcov	morcovi
+G620242	Morcov	morcovi
+G620252	Morcov	morcovi
+G620262	Morcov	morcovi
+G620282	Morcov	morcovi
+G620802	Morcov	morcovi
+G620902	Morcov	morcovi
+G630100	Hrean
+G630132	Hrean
+G640100	Păstârnac
+G640132	Păstârnac
+G640142	Păstârnac
+G640152	Păstârnac
+G640162	Păstârnac
+G640182	Păstârnac
+G660100	Țelină
+G660132	Țelină
+G660152	Țelină
+G660162	Țelină
+G660182	Țelină
+G660802	Țelină
+G680100	Ridiche	ridichi
+G680152	Ridiche	ridichi
+G691100	Ridiche	ridichi
+G691152	Ridiche	ridichi
+G710042	Fasole păstăi verde	fasole verde
+G710100	Fasole păstăi verde	fasole verde
+G710132	Fasole păstăi verde	fasole verde
+G710142	Fasole păstăi verde	fasole verde
+G710152	Fasole păstăi verde	fasole verde
+G710162	Fasole păstăi verde	fasole verde
+G710182	Fasole păstăi verde	fasole verde
+G710200	Fasole păstăi verde	fasole verde
+G710232	Fasole păstăi verde	fasole verde
+G710252	Fasole păstăi verde	fasole verde
+G710262	Fasole păstăi verde	fasole verde
+G710282	Fasole păstăi verde	fasole verde
+G710802	Fasole păstăi verde	fasole verde
+G710902	Fasole păstăi verde	fasole verde
+G750400	Soia
+G750432	Soia
+G760100	Mazăre
+G760132	Mazăre
+G760152	Mazăre
+G760162	Mazăre
+G760182	Mazăre
+G760200	Mazăre
+G760232	Mazăre
+G760252	Mazăre
+G760262	Mazăre
+G760282	Mazăre
+G760400	Mazăre
+G760432	Mazăre
+G760902	Mazăre
+G770400	Năut
+G770432	Năut
+G890702	Castravete murat	castraveți murați
+H110600	Arahidă	arahide	alune
+H110700	Arahidă	arahide	alune
+H120100	Nucă	nuci
+H120400	Nucă	nuci
+H120610	Nucă	nuci
+H130100	Alună	alune
+H130400	Alună	alune
+H130610	Alună	alune
+H154000	Lapte de cocos
+H170100	Caju
+H170600	Caju
+H170610	Caju
+H170700	Caju
+H210100	Migdală	migdale
+H210200	Migdală	migdale
+H210400	Migdală	migdale
+H210600	Migdală	migdale
+H210710	Migdală	migdale
+H250100	Fistic
+H250600	Fistic
+H250700	Fistic
+H310100	Semințe de dovleac
+H310600	Semințe de dovleac
+H320100	Sămânță de pin	muguri de pin
+H320600	Sămânță de pin	muguri de pin
+H410100	Semințe de in
+H410600	Semințe de in
+H420100	Susan
+H420610	Susan
+H430100	Sămânță de floarea-soarelui	semințe de floarea-soarelui
+H430610	Sămânță de floarea-soarelui	semințe de floarea-soarelui
+H450100	Semințe de mac	mac
+H450400	Semințe de mac	mac
+H510802	Măslină	măsline
+H720902	Năut
+H725100	Linte
+H730000	Linte
+H730032	Linte
+H730132	Linte
+H730902	Linte
+H861000	Tofu
+H861042	Tofu
+H861062	Tofu
+H861082	Tofu
+H880200	Unt de arahide
+H960000	Hummus	humus
+K110100	Cartof	cartofi
+K110132	Cartof	cartofi
+K110142	Cartof	cartofi
+K110143	Cartof	cartofi
+K110162	Cartof	cartofi
+K110182	Cartof	cartofi
+K110902	Cartof	cartofi
+K120100	Cartof	cartofi
+K120134	Cartof	cartofi
+K120164	Cartof	cartofi
+K120184	Cartof	cartofi
+K120200	Cartof	cartofi
+K120264	Cartof	cartofi
+K130200	Cartofi prăjiți
+K130262	Cartofi prăjiți
+K130362	Cartofi prăjiți
+K130492	Cartofi prăjiți
+K130592	Cartofi prăjiți
+K213000	Piure de cartofi	piure
+K270000	Gnocchi
+K270022	Gnocchi
+K270032	Gnocchi
+K270062	Gnocchi
+K270082	Gnocchi
+K271000	Gnocchi
+K271032	Gnocchi
+K420100	Cartof dulce	cartofi dulci	batat
+K420132	Cartof dulce	cartofi dulci	batat
+K420162	Cartof dulce	cartofi dulci	batat
+K420182	Cartof dulce	cartofi dulci	batat
+K420192	Cartof dulce	cartofi dulci	batat
+K430100	Topinambur
+K430132	Topinambur
+K430162	Topinambur
+K430182	Topinambur
+K701100	Ciupercă	ciuperci
+K701132	Ciupercă	ciuperci
+K701142	Ciupercă	ciuperci
+K701152	Ciupercă	ciuperci
+K701162	Ciupercă	ciuperci
+K701172	Ciupercă	ciuperci
+K701182	Ciupercă	ciuperci
+K701200	Ciupercă	ciuperci
+K701242	Ciupercă	ciuperci
+K701262	Ciupercă	ciuperci
+K701282	Ciupercă	ciuperci
+K701400	Ciupercă	ciuperci
+K701432	Ciupercă	ciuperci
+K701902	Ciupercă	ciuperci
+K702100	Trufă	trufe
+K702152	Trufă	trufe
+K702182	Trufă	trufe
+K702400	Trufă	trufe
+K702432	Trufă	trufe
+K702902	Trufă	trufe
+K718100	Hrib	hribi
+K718152	Hrib	hribi
+K718162	Hrib	hribi
+K718182	Hrib	hribi
+K718400	Hrib	hribi
+K718432	Hrib	hribi
+K718902	Hrib	hribi
+K750100	Ciupercă	ciuperci
+K750152	Ciupercă	ciuperci
+K750162	Ciupercă	ciuperci
+K750182	Ciupercă	ciuperci
+K750200	Ciupercă	ciuperci
+K750252	Ciupercă	ciuperci
+K750262	Ciupercă	ciuperci
+K750282	Ciupercă	ciuperci
+K750400	Ciupercă	ciuperci
+K750432	Ciupercă	ciuperci
+K750902	Ciupercă	ciuperci
+M011000	Lapte de oaie
+M012100	Roquefort
+M012200	Feta
+M021000	Lapte de capră
+M032100	Mozzarella
+M0A1000	Mozzarella
+M111100	Lapte
+M111200	Lapte
+M111300	Lapte
+M114100	Lapte
+M114200	Lapte
+M114300	Lapte
+M121100	Lapte acru
+M121300	Lapte acru
+M130100	Chefir	kefir
+M130300	Chefir	kefir
+M141100	Iaurt
+M141300	Iaurt
+M150000	Lapte bătut
+M172700	Smântână
+M173800	Frișcă
+M173900	Frișcă
+M181400	Lapte condensat
+M182400	Lapte condensat
+M182500	Lapte condensat
+M1B1100	Iaurt
+M1E3300	Iaurt
+M2S8300	Ayran
+M304600	Emmental
+M305700	Gruyère
+M306400	Parmezan
+M401400	Edam
+M401500	Edam
+M401600	Edam
+M401700	Edam
+M5B1600	Gorgonzola
+M601600	Brânză de Brie
+M601700	Brânză de Brie
+M601800	Brânză de Brie
+M602400	Camembert
+M602600	Camembert
+M602700	Camembert
+M602800	Camembert
+M741600	Ricotta
+M771300	Brânză topită
+M771400	Brânză topită
+M771600	Brânză topită
+M771700	Brânză topită
+M772800	Brânză topită
+M7A6800	Mascarpone
+N005000	Vin spumant
+N110000	Apă potabilă	apă
+N120000	Apă minerală	apă
+N311000	Limonadă
+N312000	Limonadă
+N314000	Limonadă
+N316000	Limonadă
+N410100	Cafea
+N410200	Cafea
+N411100	Espresso	cafea
+N414000	Cappuccino
+N630000	Ceai negru	ceai
+N630200	Ceai negru	ceai
+N630300	Ceai negru	ceai
+N630400	Ceai negru	ceai
+N630500	Ceai negru	ceai
+N630600	Ceai negru	ceai
+N630700	Ceai negru	ceai
+N630800	Ceai negru	ceai
+N670100	Ceai negru	ceai
+N720100	Ceai de plante
+N720200	Ceai de plante
+P150000	Bere de grâu	bere
+P163000	Bere
+P163100	Bere
+P1A1110	Bere de grâu	bere
+P210000	Vin alb
+P220000	Vin alb
+P230000	Vin alb
+P231000	Vin alb
+P253000	Vin roșu
+P2A1000	Vin roșu
+P2A2000	Vin roșu
+P2A3000	Vin roșu
+P610000	Coniac
+P712000	Vodcă	votcă
+P722000	Gin
+P733000	Whisky
+Q120000	Ulei de măsline
+Q160000	Ulei de in
+Q180000	Ulei de rapiță
+Q230000	Ulei de susan
+Q270000	Ulei de soia
+Q320000	Ulei de floarea-soarelui
+Q340000	Ulei de șofrănel
+Q530000	Unt de cacao
+Q550000	Ulei de cocos
+Q611000	Unt
+Q6A4000	Unt
+Q991000	Maioneză
+R111000	Sare
+R112000	Sare de mare
+R113000	Sare
+R113100	Sare
+R114000	Sare
+R135000	Muștar
+R141100	Ketchup
+R143000	Sos de soia
+R211200	Ghimbir
+R231000	Busuioc
+R258100	Piper
+R421100	Praf de copt
+R468000	Gelatină
+R912000	Sushi
+S111000	Zahăr
+S111100	Zahăr pudră
+S120000	Miere
+S132000	Gem
+S135000	Marmeladă
+S151100	Sirop de arțar
+S152000	Melasă
+S161000	Magiun de prune
+S201300	Înghețată
+S201400	Înghețată
+S201500	Înghețată
+S201600	Înghețată
+S202200	Înghețată
+S210100	Înghețată
+S210300	Înghețată
+S210400	Înghețată
+S210600	Înghețată
+S210700	Înghețată
+S210800	Înghețată
+S210900	Înghețată
+S211100	Înghețată
+S211400	Înghețată
+S211500	Înghețată
+S211700	Înghețată
+S211800	Înghețată
+S211900	Înghețată
+S220400	Înghețată
+S220500	Înghețată
+S220700	Înghețată
+S220800	Înghețată
+S220900	Înghețată
+S221000	Înghețată
+S221200	Înghețată
+S222000	Înghețată
+S231000	Înghețată
+S231200	Înghețată
+S241300	Înghețată
+S241400	Înghețată
+S241500	Înghețată
+S241600	Înghețată
+S241700	Înghețată
+S241800	Înghețată
+S241900	Înghețată
+S242400	Înghețată
+S242500	Înghețată
+S242600	Înghețată
+S242700	Înghețată
+S242800	Înghețată
+S242900	Înghețată
+S243000	Înghețată
+S243200	Înghețată
+S243300	Înghețată
+S243400	Înghețată
+S243600	Înghețată
+S243800	Înghețată
+S243900	Înghețată
+S244000	Înghețată
+S244100	Înghețată
+S244200	Înghețată
+S244300	Înghețată
+S244400	Înghețată
+S244500	Înghețată
+S244600	Înghețată
+S244800	Înghețată
+S420000	Marțipan
+S500000	Ciocolată
+S580000	Ciocolată
+S711000	Pudră de cacao	cacao
+S713000	Pudră de cacao	cacao
+T041100	Țipar	anghilă
+T041142	Țipar	anghilă
+T041152	Țipar	anghilă
+T041182	Țipar	anghilă
+T060132	Știucă
+T060182	Știucă
+T064100	Știucă
+T064152	Știucă
+T102100	Hering
+T102132	Hering
+T102162	Hering
+T102182	Hering
+T102400	Hering
+T104100	Anșoa
+T104162	Anșoa
+T104172	Anșoa
+T104182	Anșoa
+T104400	Anșoa
+T105100	Sardea	sardine	sardină
+T105172	Sardea	sardine	sardină
+T105182	Sardea	sardine	sardină
+T107100	Scrumbie	macrou
+T107172	Scrumbie	macrou
+T107182	Scrumbie	macrou
+T121100	Ton
+T121132	Ton
+T121162	Ton
+T121172	Ton
+T121182	Ton
+T121200	Ton
+T121262	Ton
+T121272	Ton
+T121282	Ton
+T209100	Merluciu
+T209132	Merluciu
+T209152	Merluciu
+T209182	Merluciu
+T209200	Merluciu
+T209232	Merluciu
+T209252	Merluciu
+T209282	Merluciu
+T311100	Cambulă
+T311152	Cambulă
+T311182	Cambulă
+T410052	Somon
+T410062	Somon
+T410072	Somon
+T410082	Somon
+T410100	Somon
+T410132	Somon
+T410200	Somon
+T410252	Somon
+T410262	Somon
+T410272	Somon
+T410282	Somon
+T410902	Somon
+T411222	Somon
+T411700	Somon
+T420132	Păstrăv
+T420152	Păstrăv
+T420162	Păstrăv
+T420172	Păstrăv
+T420182	Păstrăv
+T420232	Păstrăv
+T420252	Păstrăv
+T420262	Păstrăv
+T420282	Păstrăv
+T422100	Păstrăv
+T422112	Păstrăv
+T422200	Păstrăv
+T422272	Păstrăv
+T422400	Păstrăv
+T501100	Crap
+T501132	Crap
+T501152	Crap
+T501162	Crap
+T501182	Crap
+T501200	Crap
+T501232	Crap
+T501252	Crap
+T501262	Crap
+T501282	Crap
+T501400	Crap
+T506100	Somn
+T506152	Somn
+T506182	Somn
+T506200	Somn
+T506252	Somn
+T506282	Somn
+T506400	Somn
+T601100	Biban
+T601132	Biban
+T601152	Biban
+T601162	Biban
+T601182	Biban
+T601200	Biban
+T601232	Biban
+T601252	Biban
+T601272	Biban
+T601282	Biban
+T601400	Biban
+T603100	Șalău
+T603132	Șalău
+T603152	Șalău
+T603172	Șalău
+T603182	Șalău
+T603200	Șalău
+T603252	Șalău
+T603282	Șalău
+T603400	Șalău
+T753100	Crevete	creveți
+T753132	Crevete	creveți
+T753172	Crevete	creveți
+T753182	Crevete	creveți
+T753200	Crevete	creveți
+T753232	Crevete	creveți
+T753252	Crevete	creveți
+T753272	Crevete	creveți
+T753282	Crevete	creveți
+U010100	Carne tocată
+U010132	Carne tocată
+U010142	Carne tocată
+U010162	Carne tocată
+U010182	Carne tocată
+U010200	Carne tocată
+U010232	Carne tocată
+U010242	Carne tocată
+U010262	Carne tocată
+U010272	Carne tocată
+U011172	Carne tocată
+U012282	Carne tocată
+U020100	Carne tocată
+U020132	Carne tocată
+U020142	Carne tocată
+U020162	Carne tocată
+U020182	Carne tocată
+U020200	Carne tocată
+U020242	Carne tocată
+U020272	Carne tocată
+U022232	Carne tocată
+U023262	Carne tocată
+U024172	Carne tocată
+U171100	Vită	carne de vită
+U171142	Vită	carne de vită
+U171162	Vită	carne de vită
+U171200	Vită	carne de vită
+U171242	Vită	carne de vită
+U171262	Vită	carne de vită
+U171942	Vită	carne de vită
+U184100	Vită	carne de vită
+U184132	Vită	carne de vită
+U185100	Vită	carne de vită
+U185132	Vită	carne de vită
+U371100	Carne de vițel	vițel
+U371162	Carne de vițel	vițel
+U371200	Carne de vițel	vițel
+U371262	Carne de vițel	vițel
+U382100	Carne de vițel	vițel
+U382132	Carne de vițel	vițel
+U382200	Carne de vițel	vițel
+U382232	Carne de vițel	vițel
+U571100	Carne de porc	porc
+U571162	Carne de porc	porc
+U574100	Carne de porc	porc
+U574162	Carne de porc	porc
+U575100	Carne de porc	porc
+U575162	Carne de porc	porc
+U576100	Carne de porc	porc
+U576162	Carne de porc	porc
+U583100	Carne de porc	porc
+U583132	Carne de porc	porc
+U583200	Carne de porc	porc
+U583232	Carne de porc	porc
+V050100	Melc	melci
+V050132	Melc	melci
+V050182	Melc	melci
+V050200	Melc	melci
+V050232	Melc	melci
+V050282	Melc	melci
+V132100	Iepure
+V132142	Iepure
+V132162	Iepure
+V132200	Iepure
+V132242	Iepure
+V132262	Iepure
+V212100	Cerb	carne de cerb
+V212132	Cerb	carne de cerb
+V212142	Cerb	carne de cerb
+V212162	Cerb	carne de cerb
+V212182	Cerb	carne de cerb
+V212200	Cerb	carne de cerb
+V232100	Iepure
+V232142	Iepure
+V232162	Iepure
+V232200	Iepure
+V232242	Iepure
+V232262	Iepure
+V250100	Mistreț
+V250132	Mistreț
+V250162	Mistreț
+V250172	Mistreț
+V250182	Mistreț
+V250200	Mistreț
+V250232	Mistreț
+V250242	Mistreț
+V250262	Mistreț
+V250272	Mistreț
+V250282	Mistreț
+V256042	Mistreț
+V311100	Fazan
+V311162	Fazan
+V311200	Fazan
+V311262	Fazan
+V351182	Prepeliță
+V351200	Prepeliță
+V351242	Prepeliță
+V351262	Prepeliță
+V351282	Prepeliță
+V354100	Prepeliță
+V354142	Prepeliță
+V354162	Prepeliță
+V413000	Carne de pui	pui
+V413132	Carne de pui	pui
+V413142	Carne de pui	pui
+V413172	Carne de pui	pui
+V413182	Carne de pui	pui
+V413200	Carne de pui	pui
+V413232	Carne de pui	pui
+V413242	Carne de pui	pui
+V413272	Carne de pui	pui
+V413282	Carne de pui	pui
+V416100	Piept de pui	pui
+V416132	Piept de pui	pui
+V416142	Piept de pui	pui
+V416162	Piept de pui	pui
+V416172	Piept de pui	pui
+V416182	Piept de pui	pui
+V416200	Piept de pui	pui
+V416242	Piept de pui	pui
+V416262	Piept de pui	pui
+V416272	Piept de pui	pui
+V416282	Piept de pui	pui
+V463000	Carne de rață	rață
+V463042	Carne de rață	rață
+V463132	Carne de rață	rață
+V463162	Carne de rață	rață
+V463172	Carne de rață	rață
+V463182	Carne de rață	rață
+V464100	Carne de rață	rață
+V464132	Carne de rață	rață
+V464142	Carne de rață	rață
+V464162	Carne de rață	rață
+V464172	Carne de rață	rață
+V464182	Carne de rață	rață
+V464200	Carne de rață	rață
+V464232	Carne de rață	rață
+V464242	Carne de rață	rață
+V464262	Carne de rață	rață
+V464272	Carne de rață	rață
+V464282	Carne de rață	rață
+V471100	Gâscă
+V474100	Gâscă
+V474132	Gâscă
+V474162	Gâscă
+V474172	Gâscă
+V474182	Gâscă
+V474200	Gâscă
+V474232	Gâscă
+V474262	Gâscă
+V474272	Gâscă
+V474282	Gâscă
+V476132	Gâscă
+V476162	Gâscă
+V476172	Gâscă
+V476182	Gâscă
+V481000	Curcan	carne de curcan
+V481132	Curcan	carne de curcan
+V481162	Curcan	carne de curcan
+V481172	Curcan	carne de curcan
+V481182	Curcan	carne de curcan
+V481200	Curcan	carne de curcan
+V481232	Curcan	carne de curcan
+V481262	Curcan	carne de curcan
+V481272	Curcan	carne de curcan
+V481282	Curcan	carne de curcan
+V484100	Curcan	carne de curcan
+V484142	Curcan	carne de curcan
+V484162	Curcan	carne de curcan
+V484172	Curcan	carne de curcan
+V484182	Curcan	carne de curcan
+V484200	Curcan	carne de curcan
+V484242	Curcan	carne de curcan
+V484262	Curcan	carne de curcan
+V484272	Curcan	carne de curcan
+V484282	Curcan	carne de curcan
+V4A6100	Piept de pui	pui
+V4A6142	Piept de pui	pui
+V4A6162	Piept de pui	pui
+V4A6172	Piept de pui	pui
+V4A6182	Piept de pui	pui
+V533100	Ficat de porc
+V533182	Ficat de porc
+V533200	Ficat de porc
+V533282	Ficat de porc
+V634100	Ficat de pui
+V634182	Ficat de pui
+V634200	Ficat de pui
+V634282	Ficat de pui
+W140000	Salam
+W141200	Salam
+W142000	Salam
+W143000	Salam
+W144000	Salam
+W149300	Salam
+W154500	Salam
+W213000	Cârnați Frankfurt
+W424000	Șuncă
+W424032	Șuncă
+W424082	Șuncă
+W874100	Cârnați Frankfurt
+W880100	Lebărvurst
+X070360	Sandviș
+X070460	Sandviș
+X092060	Müsli	musli
+X092410	Müsli	musli
+X092510	Müsli	musli
+X0A5000	Müsli	musli
+X0A5010	Müsli	musli
+X0A5020	Müsli	musli
+X0A5030	Müsli	musli
+X0A5040	Müsli	musli
+X321153	Sos de roșii
+X321163	Sos de roșii
+X321211	Sos de roșii
+X321242	Sos de roșii
+X321263	Sos de roșii
+X321813	Sos de roșii
+X331143	Sos de roșii
+X331353	Sos de roșii
+X341040	Maioneză
+X341060	Maioneză
+X346250	Maioneză
+X384143	Sos de grătar
+X3A3010	Sos de roșii
+X3A7050	Maioneză
+X3A7060	Maioneză
+X3A7070	Maioneză
+X411243	Supă de pui
+X422253	Supă de pui
+X423553	Supă de pui
+X432142	Paste	paste făinoase
+X436343	Chiftea	chiftele
+X469033	Borș
+X476512	Tzatziki
+X4A8060	Supă miso
+X513063	Hrib	hribi
+X523512	Mangold	sfeclă elvețiană
+X530353	Varză murată
+X531612	Conopidă
+X532512	Broccoli
+X535312	Gulie	gulii
+X536053	Varză de Bruxelles
+X537112	Varză roșie
+X539063	Varză creață
+X545063	Sparanghel
+X545612	Sparanghel
+X553912	Ardei gras	ardei
+X558143	Dovlecel	dovlecei
+X559312	Dovleac
+X572412	Tofu
+X572512	Topinambur
+X572812	Fenicul	molură
+X573212	Țelină	apio
+X573412	Bamă	bame
+X573812	Țelină
+X5A6010	Anghinare
+X5A7010	Dovleac
+X634012	Piure de cartofi	piure
+X636012	Piure de cartofi	piure
+X636043	Piure de cartofi	piure
+X637012	Piure de cartofi	piure
+X638012	Piure de cartofi	piure
+X639012	Piure de cartofi	piure
+X654042	Cartofi prăjiți
+X6A3020	Musaca
+X730033	Lasagna
+X741112	Paste	paste făinoase
+X7A1020	Spaghete	spaghetti
+X810013	Orez cu lapte
+X810033	Orez cu lapte
+X810113	Orez cu lapte
+X810123	Orez cu lapte
+X810223	Orez cu lapte
+X810333	Orez cu lapte
+X810413	Orez cu lapte
+X810553	Orez cu lapte
+X820162	Orez
+X821112	Orez
+X821212	Orez
+X890933	Paella
+X8A1030	Orez cu lapte
+X8A1040	Orez cu lapte
+X8A1050	Orez cu lapte
+X8A1090	Sushi
+X912033	Pizza
+X912133	Pizza
+X912233	Pizza
+X912363	Pizza
+X912412	Pizza
+X914133	Pizza
+X914233	Pizza
+X915113	Pizza
+X915233	Pizza
+X915333	Pizza
+X924012	Clătită	clătite
+X925012	Clătită	clătite
+X929212	Clătită	clătite
+X930642	Clătită	clătite
+X930862	Clătită	clătite
+X931152	Clătită	clătite
+X951113	Griș cu lapte
+X951133	Griș cu lapte
+X951312	Mei
+X986143	Mămăligă	polenta
+X987512	Grâu
+X987612	Bulgur
+X988012	Hrișcă
+X988212	Porumb
+X992163	Cuș cuș	cușcuș
+X9A2050	Mămăligă	polenta
+X9A3050	Grisină	grisine
+X9A4020	Clătită	clătite
+X9A5010	Pizza
+X9A5020	Pizza
+X9A6020	Foitaj
+Y021312	Cârnat	cârnați
+Y180512	Vită	carne de vită
+Y184212	Vită	carne de vită
+Y184612	Vită	carne de vită
+Y231322	Șnițel vienez
+Y292012	Carne de vițel
+Y562032	Piept de pui	pui
+Y5A3000	Ficat de pui
+Y622112	Cod
+Y627112	Sushi
+Y730163	Omletă
+Y730243	Omletă
+Y730343	Omletă
+Y730443	Omletă
+Y730463	Omletă
+Y731163	Omletă
+Y734142	Omletă
+Y740162	Ou fiert	ouă fierte
+Y740342	Ou fiert	ouă fierte
+Y818162	Clătită	clătite
+Y846553	Orez cu lapte
+Y846653	Orez cu lapte
+Y846753	Orez cu lapte
+Y849440	Grepfrut	grapefruit
+Y891062	Clătită	clătite
+Y891142	Clătită	clătite
+Y8A4000	Griș cu lapte
+Y8A4010	Griș cu lapte
+Y8A4020	Griș cu lapte
+Y8A4030	Griș cu lapte
+Y8A4040	Griș cu lapte
+Y8A4080	Orez cu lapte
+Y8A7000	Clătită	clătite
+Y8A7010	Clătită	clătite
+Y8A8030	Aluat fraged
+Y8D5010	Tiramisu
+Y8D6000	Tiramisu
+Y8D7010	Tiramisu
+Y911160	Cheeseburger
+Y921062	Kebab de döner	șaorma
+Y921162	Kebab de döner	șaorma
+Y9A1050	Falafel
+Y9A1060	Falafel

@@ -1,0 +1,4 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="240dp" android:height="24dp" android:viewportWidth="240" android:viewportHeight="24">
+    <path android:fillColor="@color/widget_well" android:pathData="M4,0H44A4,4 0 0 1 48,4V20A4,4 0 0 1 44,24H4A4,4 0 0 1 0,20V4A4,4 0 0 1 4,0Z M54,0H100A4,4 0 0 1 104,4V20A4,4 0 0 1 100,24H54A4,4 0 0 1 50,20V4A4,4 0 0 1 54,0Z" />
+    <path android:fillColor="@color/ic_launcher_background" android:pathData="M106,0A4,4 0 0 1 106,8A4,4 0 0 1 106,16A4,4 0 0 1 106,24H233A7,7 0 0 0 240,17V7A7,7 0 0 0 233,0Z" />
+</vector>

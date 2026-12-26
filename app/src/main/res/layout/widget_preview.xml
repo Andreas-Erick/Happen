@@ -1,0 +1,16 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical"
+    android:gravity="center_vertical" android:padding="14dp" android:background="@drawable/widget_background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false"
+                android:maxLines="1" android:text="@string/widget_sample" android:textColor="@color/widget_ink" android:textSize="28sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false"
+                android:maxLines="1" android:text="@string/kcal_left" android:textColor="@color/widget_muted" android:textSize="13sp" />
+        </LinearLayout>
+        <ImageButton android:layout_width="48dp" android:layout_height="48dp" android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/add_food" android:src="@drawable/widget_preview_add" />
+    </LinearLayout>
+    <ImageView android:layout_width="match_parent" android:layout_height="24dp" android:layout_marginTop="8dp"
+        android:importantForAccessibility="no" android:scaleType="fitXY" android:src="@drawable/widget_preview_bar" />
+</LinearLayout>

@@ -1,0 +1,8 @@
+<resources>
+    <color name="ic_launcher_background">#8C2F6E</color>
+    <color name="window">#F3F2F4</color>
+    <color name="widget_card">#FFFFFF</color>
+    <color name="widget_well">#E6E3E6</color>
+    <color name="widget_ink">#1D171B</color>
+    <color name="widget_muted">#645A62</color>
+</resources>

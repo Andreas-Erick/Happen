@@ -1,0 +1,150 @@
+0	Energie (kilojouli)
+1	Energie (kilocalorii)
+2	Apă
+3	Proteine (N×6,25)
+4	Grăsimi
+5	Carbohidrați disponibili
+6	Fibre alimentare, total
+7	Alcool (etanol)
+8	Acizi organici, total
+9	Cenușă
+10	Vitamina A, echivalenți retinol (RE)
+11	Vitamina A, echivalenți de activitate retinol (RAE)
+12	Retinol
+13	Betacaroten
+14	Carotenoide, fără betacaroten
+15	Vitamina D
+16	Vitamina D3 (colecalciferol)
+17	Vitamina D2 (ergocalciferol)
+18	Vitamina E (alfa-tocoferol)
+19	Alfa-tocoferol
+20	Beta-tocoferol
+21	Gama-tocoferol
+22	Delta-tocoferol
+23	Alfa-tocotrienol
+24	Vitamina K
+25	Vitamina K1 (filochinonă)
+26	Vitamina K2 (menachinonă)
+27	Vitamina B1 (tiamină)
+28	Vitamina B2 (riboflavină)
+29	Echivalenți de niacină
+30	Niacină
+31	Acid pantotenic
+32	Vitamina B6
+33	Biotină
+34	Echivalenți de folat
+35	Folat
+36	Acid folic, sintetic
+37	Vitamina B12 (cobalamină)
+38	Vitamina C
+39	Sare (clorură de sodiu)
+40	Sodiu
+41	Clorură
+42	Potasiu
+43	Calciu
+44	Magneziu
+45	Fosfor
+46	Sulf
+47	Fier
+48	Zinc
+49	Iod
+50	Cupru
+51	Mangan
+52	Fluorură
+53	Crom
+54	Molibden
+55	Acid acetic
+56	Acid citric
+57	Acid lactic
+58	Acid malic
+59	Acid tartric
+60	Polioli, total
+61	Manitol
+62	Sorbitol
+63	Xilitol
+64	Monozaharide, total
+65	Glucoză
+66	Fructoză
+67	Galactoză
+68	Dizaharide, total
+69	Zaharoză
+70	Maltoză
+71	Lactoză
+72	Zaharuri (mono- și dizaharide), total
+73	Oligozaharide disponibile
+74	Amidon (amidon, glicogen, dextrine)
+75	Fibre cu masă moleculară mică
+76	Fibre cu masă moleculară mare
+77	Fibre insolubile în apă
+78	Fibre solubile în apă
+79	Fibre cu masă moleculară mare, solubile
+80	Fibre cu masă moleculară mare, insolubile
+81	Acizi grași saturați, total
+82	Acid gras C4:0 (acid butiric)
+83	Acid gras C6:0 (acid caproic)
+84	Acid gras C8:0 (acid caprilic)
+85	Acid gras C10:0 (acid capric)
+86	Acid gras C12:0 (acid lauric)
+87	Acid gras C14:0 (acid miristic)
+88	Acid gras C15:0 (acid pentadecilic)
+89	Acid gras C16:0 (acid palmitic)
+90	Acid gras C17:0 (acid margaric)
+91	Acid gras C18:0 (acid stearic)
+92	Acid gras C20:0 (acid arahidic)
+93	Acid gras C22:0 (acid behenic)
+94	Acid gras C24:0 (acid lignoceric)
+95	Acizi grași mononesaturați, total
+96	Acid gras C14:1 n-5 cis (acid miristoleic)
+97	Acid gras C16:1 n-7 cis (acid palmitoleic)
+98	Acid gras C18:1 n-7 cis (acid vaccenic)
+99	Acid gras C18:1 n-9 cis (acid oleic)
+100	Acid gras C20:1 n-9 cis (acid gondoic)
+101	Acid gras C22:1 n-9 cis (acid erucic)
+102	Acizi grași polinesaturați, total
+103	Acizi grași polinesaturați n-3 (omega-3), total
+104	Acid gras C18:3 n-3 (acid alfa-linolenic)
+105	Acid gras C18:4 n-3 (acid stearidonic)
+106	Acid gras C20:5 n-3 (acid eicosapentaenoic, EPA)
+107	Acid gras C22:5 n-3 (acid docosapentaenoic)
+108	Acid gras C22:6 n-3 (acid docosahexaenoic, DHA)
+109	Acizi grași polinesaturați n-6 (omega-6), total
+110	Acid gras C18:2 n-6 (acid linoleic)
+111	Acid gras C18:2 conjugat (acid linoleic conjugat)
+112	Acid gras C18:3 n-6 (acid gama-linolenic)
+113	Acid gras C20:2 n-6 (acid eicosadienoic)
+114	Acid gras C20:3 n-6 (acid dihomo-gama-linolenic)
+115	Acid gras C20:4 n-6 (acid arahidonic)
+116	Alți acizi grași
+117	Colesterol
+118	Aminoacizi esențiali, total
+119	Alanină
+120	Arginină
+121	Acid aspartic, inclusiv asparagină
+122	Cisteină
+123	Acid glutamic, inclusiv glutamină
+124	Glicină
+125	Histidină
+126	Izoleucină
+127	Leucină
+128	Lizină
+129	Metionină
+130	Fenilalanină
+131	Prolină
+132	Serină
+133	Treonină
+134	Triptofan
+135	Tirozină
+136	Valină
+137	Azot, total
+Energy	Energie
+Proximate composition	Compoziție de bază
+Carbohydrates (without dietary fibre)	Carbohidrați (fără fibre)
+Dietary fibres	Fibre alimentare
+Organic acids	Acizi organici
+Fat-soluble vitamins	Vitamine liposolubile
+Water-soluble vitamins	Vitamine hidrosolubile
+Elements	Minerale
+Polyols	Polioli
+Fatty acids	Acizi grași
+Other components	Alte componente
+Amino acids	Aminoacizi

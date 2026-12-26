@@ -1,0 +1,314 @@
+Camembert	Camembert
+Edam	Edam
+Emmental	Emmental
+Gorgonzola	Gorgonzola
+Gruyère (brânză)	Gruyère
+Roquefort	Roquefort cheese
+acerola	Malpighia glabra
+afin	huckleberry
+agriș	Ribes uva-crispa
+albuș	egg white
+aluat fraged	shortcrust pastry
+alună	hazelnut
+ananas	Ananas comosus
+anghinare	Cynara scolymus
+anșoa	Engraulidae
+apă minerală	mineral water
+apă potabilă	drinking water
+arahidă	peanut
+ardei gras	Capsicum
+ardei iute	chili pepper
+arpagic	Allium schoenoprasum
+avocado	Persea americana
+ayran	ayran
+baclava	baklava
+bacon	bacon
+bamă	Abelmoschus esculentus
+banană	Banana
+bere	beer
+bere de grâu	wheat beer
+bezea	meringue
+biban	European perch
+borș	Borș
+broccoli	broccoli
+brânză de Brie	brie
+brânză din lapte de oaie	sheep milk cheese
+brânză topită	processed cheese
+budincă	pudding
+bulgur	bulgur
+burtă	tripe
+busuioc	basil
+băutură spirtoasă	alcoholic beverage
+cabanos	Cabanossi
+cafea	coffee
+caisă	Prunus armeniaca
+caju	Cashew
+cambulă	European flounder
+caper	caper
+cappuccino	cappuccino
+carne de porc	pork
+carne de pui	chicken as food
+carne de rață	duck meat
+carne de vițel	veal
+carne tocată	minced meat
+cartof	potato
+cartof dulce	sweet potato
+cartofi prăjiți	fries
+castravete	Cucumis sativus
+castravete murat	pickled cucumber
+caviar	caviar
+ceai de plante	herbal tea
+ceai negru	black tea
+ceapă	onion
+cerb	Cervidae
+cheeseburger	cheeseburger
+chefir	kefir
+chiflă	bread roll
+chiftea	meatball
+chips	potato chip
+cimbru	Thymus
+ciocolată	chocolate
+cireașă	cherry
+ciupercă	mushroom
+clătită	crêpe
+coacaze rosii	redcurrant
+coacăz negru	Ribes nigrum
+cod	code
+coniac	cognac
+conopidă	Brassica oleracea var. botrytis
+cotlet	meat chop
+crap	Cyprinus carpio
+creson	Lepidium sativum
+crevete	shrimp
+croasant	croissant
+curcan	Wild Turkey
+curmală	date
+cuș cuș	couscous
+cârnat	sausage
+cârnați Frankfurt	Frankfurter Würstchen
+căprioară	roe deer
+căpșună	Fragaria
+dovleac	Cucurbita maxima
+dovlecel	zucchini
+drojdie de brutărie	baker's yeast
+espresso	espresso
+falafel	falafel
+fasole	Phaseolus vulgaris
+fasole pastai verde	green bean
+fazan	Common Pheasant
+fenicul	Foeniculum vulgare
+feta	feta
+ficat de porc	pork liver
+ficat de pui	chicken liver
+fish and chips	fish and chips
+fistic	Pistacia vera
+floricele de porumb	popcorn
+foitaj	puff pastry
+frișcă	whipped cream
+fructe de mare	seafood
+fructul pasiunii	Passiflora edulis
+făină de grâu	wheat flour
+gelatină	gelatin
+gem	jam
+ghimbir	ginger
+gin	Gin
+gnocchi	gnocchi
+gogoașă	doughnut
+grepfrut	grapefruit
+grisină	breadstick
+griș cu lapte	semolina pudding
+grâu	Triticum
+grâu dur	Triticum durum
+guguluf	Gugelhupf
+gulie	kohlrabi
+gutui	quince
+gâscă	Anserini
+gălbenuș	Crepis setosa
+halloumi	halloumi
+hașmă	Allium ascalonicum
+hering	Clupea
+hrean	Armoracia rusticana
+hrib	Boletus edulis
+hrișcă	Fagopyrum esculentum
+hummus	hummus
+hurma	persimmon
+iaurt	yogurt
+iepure	rabbit
+kebab de döner	doner kebab
+ketchup	ketchup
+kiwi	kiwifruit
+kumquat	cumquat
+lapte	milk
+lapte acru	soured milk
+lapte bătut	buttermilk
+lapte condensat	condensed milk
+lapte de capră	goat milk
+lapte de cocos	coconut milk
+lapte de oaie	sheep milk
+lapte praf	milk powder
+lasagna	lasagna
+lebărvurst	liverwurst
+leurdă	Allium ursinum
+limonadă	lemonade
+linte	Lens culinaris
+lămâie	lemon
+lămâie verde	lime
+magiun de prune	powidl
+maioneză	mayonnaise
+mandarină	Mandarin
+mango	mango
+mangold	chard
+margarină	margarine
+marmeladă	marmalade
+marțipan	marzipan
+mascarpone	mascarpone
+mazăre	Pisum sativum
+mei	Panicum miliaceum
+melasă	molasses
+melc	snail
+merișor	cranberry
+merluciu	Merluccius merluccius
+miere	honey
+migdală	almond
+mistreț	wild boar
+morcov	carrot
+mozzarella	mozzarella
+mură	outhaul
+musaca	moussaka
+muștar	mustard
+müsli	muesli
+măceș	rose hip
+mămăligă	mămăligă
+măr	apple
+mărar	Anethum graveolens
+măslină	olive
+nucă	nut
+năut	cicer arietinum
+omletă	omelette
+orez	rice
+orez cu lapte	rice pudding
+orz	Hordeum vulgare
+orz perlat	pearl barley
+ou	egg
+ou fiert	boiled egg
+ovăz	Avena sativa
+paella	paella
+papaya	Carica papaya
+parmezan	Parmesan
+pară	pear
+paste	pasta
+pepene galben	Cucumis melo
+pepene verde	watermelon
+pesmet	bread crumbs
+piept de pui	chicken breast
+piersic	Prunus persica
+piper	Piper
+piure de cartofi	mashed potato
+pizza	Pizza
+pomelo	pomelo
+portocală	orange
+porumb	maize
+praf de copt	baking powder
+praz	Praz
+prepeliță	Common Quail
+prună	Prunus domestica
+pudră de cacao	cocoa bean
+pâine albă	white bread
+pâine prăjită	toast
+păstrăv	trout
+păstârnac	Pastinaca sativa
+pătrunjel	parsley
+quinoa	Chenopodium quinoa
+revent	rhubarb
+ricotta	ricotta
+ridiche	Raphanus sativus
+rodie	pomegranate
+rom	Romania
+rozmarin	rosemary
+roșie	tomato
+rucola	Eruca vesicaria subsp. sativa
+salam	salami
+salată verde	Lactuca sativa
+sandviș	sandwich
+sardea	European pilchard
+sare	salt
+sare de mare	sea salt
+scorțișoară	cinnamon
+scrumbie	Atlantic mackerel
+secară	Secale cereale
+seminţe de in	flaxseed
+semințe de dovleac	Pumpkin Seeds
+semințe de mac	poppy seed
+sfeclă roșie	Beta vulgaris
+sirop de arțar	maple syrup
+smochină	Ficus carica
+smoothie	smoothie
+smântână	cream
+soia	soybean
+somn	sleep
+somon	Atlantic salmon
+sos de grătar	barbecue sauce
+sos de roșii	tomato sauce
+sos de soia	soy sauce
+sos olandez	hollandaise sauce
+spaghete	spaghetti
+spanac	Spinacia oleracea
+sparanghel	Asparagus officinalis
+spelta	Spelta
+stafidă	raisin
+strugure	grape
+suc de grepfrut	grapefruit juice
+suc de lămâie	lemon juice
+suc de tomate	tomato juice
+supa miso	miso soup
+supă de pui	chicken stock
+susan	Susan
+sushi	sushi
+sămânță de floarea-soarelui	sunflower seed
+sămânță de pin	pine nut
+tiramisu	tiramisu
+tofu	tofu
+ton	color
+topinambur	Helianthus tuberosus
+trufă	truffle
+turtă dulce	gingerbread
+tzatziki	Tzatziki
+ulei de cocos	coconut oil
+ulei de floarea-soarelui	sunflower oil
+ulei de in	linseed oil
+ulei de măsline	olive oil
+ulei de palmier	palm oil
+ulei de rapiță	rapeseed oil
+ulei de soia	soybean oil
+ulei de susan	sesame oil
+ulei de șofrănel	safflower oil
+unt	butter
+unt de arahide	peanut butter
+unt de cacao	cocoa butter
+untură	lard
+urzică	Urtica dioica
+usturoi	Allium sativum
+vafă	waffle
+varza creață	Savoy cabbage
+varză albă	cabbage
+varză de Bruxelles	Brussels sprouts
+varză murată	sauerkraut
+varză roșie	red cabbage
+vin alb	white wine
+vin roșu	red wine
+vin spumant	German sparkling wine
+vită	beef
+vișin	
+vodcă	vodka
+vânătă	eggplant
+whisky	whisky
+zahăr	sugar
+zahăr pudră	powdered sugar
+zmeură	raspberry
+înghețată	ice cream
+șalău	zander
+șnițel vienez	Wiener schnitzel
+știucă	pike
+șuncă	ham
+țelină	Apium graveolens
+țipar	Misgurnus fossilis

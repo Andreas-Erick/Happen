@@ -1,0 +1,7 @@
+<resources>
+    <color name="window">#000000</color>
+    <color name="widget_card">#161315</color>
+    <color name="widget_well">#2A2529</color>
+    <color name="widget_ink">#F3EFF2</color>
+    <color name="widget_muted">#A99FA6</color>
+</resources>

@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.Happen" parent="Theme.AppCompat.DayNight.NoActionBar"><item name="android:windowBackground">@color/window</item></style>
+</resources>
