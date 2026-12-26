@@ -22,6 +22,8 @@ jobs:
     env:
       # Installed copies only accept updates signed with this key
       CERTIFICATE: e47d910b92d9a71d8856f0d68307f41cab00bd722cac0dd68f5eb1e570725b69
+      # Where the build looks for the key. Without this it follows XDG_CONFIG_HOME, which GitHub sets
+      ANDROID_USER_HOME: /home/runner/.android
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -52,8 +54,8 @@ jobs:
             echo "::error::The secret KEYSTORE_BASE64 is missing, see README"
             exit 1
           fi
-          mkdir -p ~/.android
-          echo "$KEYSTORE_BASE64" | base64 -d > ~/.android/debug.keystore
+          mkdir -p "$ANDROID_USER_HOME"
+          echo "$KEYSTORE_BASE64" | base64 -d > "$ANDROID_USER_HOME/debug.keystore"
 
       - name: Build
         run: ./gradlew assembleRelease
