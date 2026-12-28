@@ -135,7 +135,7 @@
     <string name="keep_current">Păstrează ce am acum</string>
     <string name="coaching_waiting">O sugestie are nevoie de date din circa trei săptămâni: 14 zile înregistrate și 12 cântăriri. Primele două săptămâni după un obiectiv nou nu contează, pentru că apa mișcă acul cântarului.</string>
     <string name="profile_goal">Profil și obiectiv</string>
-    <string name="profile_hint">Pe baza lor, Happen îți sugerează ținta de calorii și cantitățile recomandate de vitamine și minerale.</string>
+    <string name="profile_hint">Pe baza lor, Sitos îți sugerează ținta de calorii și cantitățile recomandate de vitamine și minerale.</string>
     <string name="sex">Sex</string>
     <string name="sex_hint">Formulele au valori doar pentru acestea două.</string>
     <string name="male">Masculin</string>
@@ -153,8 +153,8 @@
     <string name="maintain">Mă mențin</string>
     <string name="gain">Iau în greutate</string>
     <string name="pace">Schimbare pe săptămână</string>
-    <string name="refuse_under18">Happen sugerează ținte doar pentru adulți. Te rugăm să vorbești cu un medic.</string>
-    <string name="refuse_underweight">Greutatea ta este deja sub intervalul sănătos, așa că Happen nu sugerează să slăbești mai mult.</string>
+    <string name="refuse_under18">Sitos sugerează ținte doar pentru adulți. Te rugăm să vorbești cu un medic.</string>
+    <string name="refuse_underweight">Greutatea ta este deja sub intervalul sănătos, așa că Sitos nu sugerează să slăbești mai mult.</string>
     <string name="refuse_fast">Ritmul este prea rapid pentru greutatea ta. Alege cel mult %1$s kg pe săptămână.</string>
     <string name="target_limited">Pentru acest ritm ar trebui să mănânci prea puțin, așa că ținta se oprește la un minim sigur.</string>
     <string name="use_target">Folosește %1$s kcal pe zi</string>
@@ -181,10 +181,10 @@
     <string name="saved_ok">Salvat.</string>
     <string name="restored_ok">Copia a fost restaurată.</string>
     <string name="file_failed">Fișierul nu a putut fi citit sau scris. Nu s-a schimbat nimic.</string>
-    <string name="not_a_backup">Aceasta nu este o copie Happen sau fișierul este deteriorat. Nu s-a schimbat nimic.</string>
+    <string name="not_a_backup">Aceasta nu este o copie Sitos sau fișierul este deteriorat. Nu s-a schimbat nimic.</string>
     <string name="sources">Surse de date</string>
     <string name="sources_text">Alimente generice: Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0, Deutsche Nährstoffdatenbank. Karlsruhe. DOI 10.25826/Data20251217-134202-0, licență CC BY 4.0. Numele și valorile au fost convertite pentru această aplicație.\n\nNumele românești ale alimentelor: Wikidata (CC0).\n\nProduse de marcă: Open Food Facts, disponibile sub Open Database License (ODbL).\n\nValori de referință: EFSA, Dietary Reference Values for nutrients, summary report (2017).\n\nLimite superioare: EFSA, Overview on Tolerable Upper Intake Levels, versiunea 11 (2025).\n\nModelul de greutate: Hall et al., The Lancet 2011;378:826–837.</string>
-    <string name="not_medical">Happen oferă estimări, nu sfaturi medicale.</string>
+    <string name="not_medical">Sitos oferă estimări, nu sfaturi medicale.</string>
     <string name="widget_description">Caloriile rămase azi, cu un buton pentru adăugarea alimentelor</string>
     <string name="widget_sample">1.146</string>
     <string name="delete_question">Ștergi definitiv?</string>
@@ -283,7 +283,7 @@
     <string name="search_names_hint">Găsește alimentul și sub alte nume, în orice limbă. Numele lui rămâne același.</string>
     <string name="search_names_field">Nume, separate prin virgulă</string>
     <string name="coaching_off_question">Sunt însărcinată, alăptez sau am avut o tulburare de alimentație</string>
-    <string name="coaching_off_text">Happen nu mai sugerează nimic despre greutate sau calorii. Jurnalul funcționează în continuare. Cantitățile recomandate sunt pentru adulți în afara sarcinii și alăptării, așa că întreabă medicul ce ți se potrivește.</string>
+    <string name="coaching_off_text">Sitos nu mai sugerează nimic despre greutate sau calorii. Jurnalul funcționează în continuare. Cantitățile recomandate sunt pentru adulți în afara sarcinii și alăptării, așa că întreabă medicul ce ți se potrivește.</string>
     <string name="coaching_is_off">Sugestiile despre greutate și calorii sunt oprite. Poți schimba asta în profil.</string>
     <string name="manual_target_only">Stabilește-ți propria țintă de calorii</string>
     <string name="goal_by_pace">După ritm</string>
@@ -292,11 +292,11 @@
     <string name="goal_date">De atins până la %1$s</string>
     <string name="choose_goal_date">Alege o dată</string>
     <string name="fill_goal">Introdu greutatea dorită și alege o dată.</string>
-    <string name="refuse_goal_underweight">Ar fi sub intervalul sănătos. La înălțimea ta, Happen te ajută până la %1$s kg.</string>
+    <string name="refuse_goal_underweight">Ar fi sub intervalul sănătos. La înălțimea ta, Sitos te ajută până la %1$s kg.</string>
     <string name="goal_not_below">Ca să slăbești, greutatea dorită trebuie să fie sub greutatea ta de acum.</string>
     <string name="goal_not_above">Ca să iei în greutate, greutatea dorită trebuie să fie peste greutatea ta de acum.</string>
     <string name="measured_basis">Pe baza unui consum de circa %1$s kcal pe zi, calculat din greutatea și jurnalul tău.</string>
-    <string name="goal_out_of_reach">Happen nu găsește o cale sigură spre această greutate. Încearcă o greutate mai apropiată de cea de acum.</string>
+    <string name="goal_out_of_reach">Sitos nu găsește o cale sigură spre această greutate. Încearcă o greutate mai apropiată de cea de acum.</string>
     <string name="date_too_soon">Până atunci s-ar putea doar într-un ritm nesănătos de rapid. Cea mai apropiată dată realistă este %1$s.</string>
     <string name="use_date">Folosește %1$s</string>
     <string name="goal_line">Obiectiv: %1$s kg până la %2$s</string>
@@ -310,7 +310,7 @@
     <string name="maintain_now">Îmi păstrez greutatea</string>
     <string name="not_yet">Încă nu</string>
     <string name="plateau">Greutatea ta nu mai scade</string>
-    <string name="plateau_text">După patru săptămâni, este mai mult decât apă. Cel mai des lipsește ceva din jurnal, de exemplu uleiul, băuturile sau ce guști când gătești. Dacă jurnalul este complet, poate că ținta ta trebuie schimbată. Happen îți sugerează asta când datele sunt destul de clare.</string>
+    <string name="plateau_text">După patru săptămâni, este mai mult decât apă. Cel mai des lipsește ceva din jurnal, de exemplu uleiul, băuturile sau ce guști când gătești. Dacă jurnalul este complet, poate că ținta ta trebuie schimbată. Sitos îți sugerează asta când datele sunt destul de clare.</string>
     <string name="water">Probabil este doar apă</string>
     <string name="water_text">Cântarul stă pe loc de câteva zile, dar pe patru săptămâni slăbești în continuare. Nu trebuie să mănânci mai puțin.</string>
     <string name="s_vitamin_a">Vitamina A (retinol)</string>

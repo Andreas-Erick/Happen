@@ -135,7 +135,7 @@
     <string name="keep_current">Beibehalten</string>
     <string name="coaching_waiting">Ein Vorschlag braucht etwa drei Wochen Daten: 14 Tage mit Einträgen und 12 Messungen. Die ersten zwei Wochen nach einem neuen Gewichtsziel zählen nicht, weil Wasser die Waage bewegt.</string>
     <string name="profile_goal">Profil und Ziel</string>
-    <string name="profile_hint">Damit schlägt Happen dein Kalorienziel und empfohlene Mengen für Vitamine und Mineralstoffe vor.</string>
+    <string name="profile_hint">Damit schlägt Sitos dein Kalorienziel und empfohlene Mengen für Vitamine und Mineralstoffe vor.</string>
     <string name="sex">Geschlecht</string>
     <string name="sex_hint">Die Formeln haben nur für diese beiden Werte.</string>
     <string name="male">Männlich</string>
@@ -153,8 +153,8 @@
     <string name="maintain">Halten</string>
     <string name="gain">Zunehmen</string>
     <string name="pace">Veränderung pro Woche</string>
-    <string name="refuse_under18">Happen schlägt nur Erwachsenen Ziele vor. Sprich bitte mit einer Ärztin oder einem Arzt.</string>
-    <string name="refuse_underweight">Dein Gewicht liegt schon unter dem gesunden Bereich. Happen schlägt deshalb keine Abnahme vor.</string>
+    <string name="refuse_under18">Sitos schlägt nur Erwachsenen Ziele vor. Sprich bitte mit einer Ärztin oder einem Arzt.</string>
+    <string name="refuse_underweight">Dein Gewicht liegt schon unter dem gesunden Bereich. Sitos schlägt deshalb keine Abnahme vor.</string>
     <string name="refuse_fast">Dieses Tempo ist für dein Gewicht zu schnell. Wähle höchstens %1$s kg pro Woche.</string>
     <string name="target_limited">Für dieses Tempo müsstest du zu wenig essen. Das Ziel endet deshalb bei einem sicheren Minimum.</string>
     <string name="use_target">%1$s kcal am Tag verwenden</string>
@@ -181,10 +181,10 @@
     <string name="saved_ok">Gespeichert.</string>
     <string name="restored_ok">Sicherung wiederhergestellt.</string>
     <string name="file_failed">Die Datei konnte nicht gelesen oder geschrieben werden. Es wurde nichts geändert.</string>
-    <string name="not_a_backup">Das ist keine Happen-Sicherung, oder die Datei ist beschädigt. Es wurde nichts geändert.</string>
+    <string name="not_a_backup">Das ist keine Sitos-Sicherung, oder die Datei ist beschädigt. Es wurde nichts geändert.</string>
     <string name="sources">Datenquellen</string>
     <string name="sources_text">Allgemeine Lebensmittel: Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0, Deutsche Nährstoffdatenbank. Karlsruhe. DOI 10.25826/Data20251217-134202-0, Lizenz CC BY 4.0. Namen und Werte wurden für diese App umgewandelt.\n\nMarkenprodukte: Open Food Facts, verfügbar unter der Open Database License (ODbL).\n\nReferenzwerte: EFSA, Dietary Reference Values for nutrients, Summary Report (2017).\n\nRumänische Lebensmittelnamen: Wikidata (CC0).\n\nHöchstmengen: EFSA, Overview on Tolerable Upper Intake Levels, Version 11 (2025).\n\nGewichtsmodell: Hall et al., The Lancet 2011;378:826–837.</string>
-    <string name="not_medical">Happen liefert Schätzwerte, keine medizinische Beratung.</string>
+    <string name="not_medical">Sitos liefert Schätzwerte, keine medizinische Beratung.</string>
     <string name="widget_description">Übrige Kalorien heute, mit Knopf zum Hinzufügen</string>
     <string name="widget_sample">1.146</string>
     <string name="delete_question">Endgültig löschen?</string>
@@ -283,7 +283,7 @@
     <string name="search_names_hint">Finde dieses Lebensmittel auch unter anderen Namen, in jeder Sprache. Sein Name bleibt gleich.</string>
     <string name="search_names_field">Namen, mit Komma getrennt</string>
     <string name="coaching_off_question">Ich bin schwanger, stille oder hatte schon eine Essstörung</string>
-    <string name="coaching_off_text">Happen schlägt dann nichts zu Gewicht oder Kalorien vor. Dein Tagebuch funktioniert weiter. Die empfohlenen Mengen gelten für Erwachsene außerhalb von Schwangerschaft und Stillzeit. Frag in der Arztpraxis, was für dich richtig ist.</string>
+    <string name="coaching_off_text">Sitos schlägt dann nichts zu Gewicht oder Kalorien vor. Dein Tagebuch funktioniert weiter. Die empfohlenen Mengen gelten für Erwachsene außerhalb von Schwangerschaft und Stillzeit. Frag in der Arztpraxis, was für dich richtig ist.</string>
     <string name="coaching_is_off">Vorschläge zu Gewicht und Kalorien sind aus. Das kannst du im Profil ändern.</string>
     <string name="manual_target_only">Eigenes Kalorienziel festlegen</string>
     <string name="goal_by_pace">Nach Tempo</string>
@@ -292,11 +292,11 @@
     <string name="goal_date">Erreichen bis %1$s</string>
     <string name="choose_goal_date">Datum wählen</string>
     <string name="fill_goal">Gib dein Zielgewicht ein und wähle ein Datum.</string>
-    <string name="refuse_goal_underweight">Das läge unter dem gesunden Bereich. Bei deiner Größe hilft Happen bis %1$s kg.</string>
+    <string name="refuse_goal_underweight">Das läge unter dem gesunden Bereich. Bei deiner Größe hilft Sitos bis %1$s kg.</string>
     <string name="goal_not_below">Zum Abnehmen muss das Ziel unter deinem jetzigen Gewicht liegen.</string>
     <string name="goal_not_above">Zum Zunehmen muss das Ziel über deinem jetzigen Gewicht liegen.</string>
     <string name="measured_basis">Beruht auf einem Verbrauch von etwa %1$s kcal am Tag, berechnet aus deinem Gewicht und Tagebuch.</string>
-    <string name="goal_out_of_reach">Happen findet keinen sicheren Weg zu diesem Gewicht. Versuche ein Ziel näher an deinem jetzigen Gewicht.</string>
+    <string name="goal_out_of_reach">Sitos findet keinen sicheren Weg zu diesem Gewicht. Versuche ein Ziel näher an deinem jetzigen Gewicht.</string>
     <string name="date_too_soon">Bis dahin ginge es nur ungesund schnell. Das früheste realistische Datum ist %1$s.</string>
     <string name="use_date">%1$s verwenden</string>
     <string name="goal_line">Ziel: %1$s kg bis %2$s</string>
@@ -310,7 +310,7 @@
     <string name="maintain_now">Gewicht halten</string>
     <string name="not_yet">Noch nicht</string>
     <string name="plateau">Dein Gewicht sinkt nicht mehr</string>
-    <string name="plateau_text">Nach vier Wochen ist das mehr als Wasser. Am häufigsten fehlt etwas im Tagebuch, etwa Öl, Getränke oder Probieren beim Kochen. Ist das Tagebuch vollständig, muss vielleicht dein Tagesziel angepasst werden. Happen schlägt das vor, sobald die Daten klar genug sind.</string>
+    <string name="plateau_text">Nach vier Wochen ist das mehr als Wasser. Am häufigsten fehlt etwas im Tagebuch, etwa Öl, Getränke oder Probieren beim Kochen. Ist das Tagebuch vollständig, muss vielleicht dein Tagesziel angepasst werden. Sitos schlägt das vor, sobald die Daten klar genug sind.</string>
     <string name="water">Das ist wahrscheinlich Wasser</string>
     <string name="water_text">Die Waage steht seit ein paar Tagen still, aber über vier Wochen nimmst du weiter ab. Du musst nicht weniger essen.</string>
     <string name="s_vitamin_a">Vitamin A (Retinol)</string>

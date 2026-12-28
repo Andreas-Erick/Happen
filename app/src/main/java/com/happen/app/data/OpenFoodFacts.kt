@@ -19,7 +19,7 @@ internal const val LONGEST_NAME = 200
 
 /** Open Food Facts allows 15 product reads and 10 searches a minute, and no search while typing. */
 class OpenFoodFacts {
-    private val headers = mapOf("User-Agent" to "Happen/1.0")
+    private val headers = mapOf("User-Agent" to "Sitos/1.0")
 
     suspend fun product(barcode: String): Lookup<Food> = guarded("off.product") {
         val reply = http("https://world.openfoodfacts.org/api/v3/product/${encode(barcode)}.json?fields=$FIELDS", headers, followRedirects = true)

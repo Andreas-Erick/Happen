@@ -72,7 +72,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          name="Happen-${GITHUB_REF_NAME#v}"
+          name="Sitos-${GITHUB_REF_NAME#v}"
           cp app/build/outputs/apk/release/app-release.apk "$name.apk"
           zip -j "$name-mapping.zip" app/build/outputs/mapping/release/mapping.txt
           gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \

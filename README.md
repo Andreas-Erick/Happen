@@ -1,6 +1,6 @@
-# Happen
+# Sitos
 
-A private calorie and nutrition diary for Android, in English, German and Romanian. Built with Kotlin, Jetpack Compose and Room. "Happen" is German for a bite.
+A private calorie and nutrition diary for Android, in English, German and Romanian. Built with Kotlin, Jetpack Compose and Room. "Sitos" is Greek for grain, bread and food.
 
 <img src="docs/screenshots/day.png" width="160" alt="Day screen: 916 kcal left, with the meals below">
 <img src="docs/screenshots/search.png" width="160" alt="Food search with results for lentil">
@@ -22,7 +22,7 @@ The diary in the screenshots is made up.
 
 **Not planned:** accounts, cloud sync, reminders, streaks, exercise calories, tracking of medicines.
 
-An unknown nutrient amount is shown as unknown, never as zero. Happen is not a medical device.
+An unknown nutrient amount is shown as unknown, never as zero. Sitos is not a medical device.
 
 ## How it fits together
 
@@ -34,6 +34,8 @@ flowchart TD
   DATA --> BLS[("bundled BLS table")]
   DATA -. "only on request" .-> WEB["Open Food Facts, AI provider"]
 ```
+
+The app was called Happen until version 1.4.0. The package `com.happen.app`, the class names and the marker in backups keep that name, because changing the app ID would start an empty diary.
 
 `domain` imports nothing from Android and is covered by plain unit tests. Terms used in the code and the app are defined in [GLOSSARY.md](GLOSSARY.md).
 
@@ -58,7 +60,7 @@ flowchart TD
 ```
 
 > [!WARNING]
-> `connectedDebugAndroidTest` runs on every connected device and uninstalls Happen there, diary included. Disconnect your phone first.
+> `connectedDebugAndroidTest` runs on every connected device and uninstalls Sitos there, diary included. Disconnect your phone first.
 
 <details>
 <summary>Release build, signing and updates</summary>
@@ -84,7 +86,7 @@ The database has version 2. Every new version needs a migration, which `Migratio
 $key = "$HOME\.android\debug.keystore"
 $bytes = [IO.File]::ReadAllBytes($key)
 [Convert]::ToBase64String($bytes) |
-  gh secret set KEYSTORE_BASE64 -R Andreas-Erick/Happen
+  gh secret set KEYSTORE_BASE64 -R Andreas-Erick/Sitos
 ```
 
 A fork needs its own key and its own `CERTIFICATE` value in the workflow.
@@ -96,7 +98,7 @@ A fork needs its own key and its own `CERTIFICATE` value in the workflow.
 
 Errors are kept in a small log on the phone that is only shared from Settings. It must never contain keys, food names, weights or replies; see `data/ErrorLog.kt`.
 
-Its line numbers only make sense with the `mapping.txt` of the same build. Each release has it as `Happen-<version>-mapping.zip`. For builds of your own, keep it yourself. Decode a log with `retrace` from the Android command-line tools.
+Its line numbers only make sense with the `mapping.txt` of the same build. Each release has it as `Sitos-<version>-mapping.zip`. For builds of your own, keep it yourself. Decode a log with `retrace` from the Android command-line tools.
 
 </details>
 

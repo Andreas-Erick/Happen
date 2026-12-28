@@ -117,9 +117,9 @@ fun SettingsScreen(vm: HappenViewModel, onBack: () -> Unit, onGoal: () -> Unit) 
             Heading(stringResource(R.string.your_data))
             Muted(stringResource(R.string.data_hint), Modifier.padding(vertical = 6.dp))
             FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                OutlinedButton({ saveBackup.launch("happen-${LocalDate.now()}.json") }) { Text(stringResource(R.string.export_backup)) }
+                OutlinedButton({ saveBackup.launch("sitos-${LocalDate.now()}.json") }) { Text(stringResource(R.string.export_backup)) }
                 OutlinedButton({ openBackup.launch(arrayOf("application/json", "application/octet-stream", "text/plain")) }) { Text(stringResource(R.string.import_backup)) }
-                OutlinedButton({ saveCsv.launch("happen-${LocalDate.now()}.csv") }) { Text(stringResource(R.string.export_csv)) }
+                OutlinedButton({ saveCsv.launch("sitos-${LocalDate.now()}.csv") }) { Text(stringResource(R.string.export_csv)) }
                 OutlinedButton({
                     val log = runCatching { ErrorLog.shareIntent(context) }.onFailure { ErrorLog.add("log.share", it) }.getOrNull()
                     if (log == null) message = R.string.no_errors else context.startActivity(log)

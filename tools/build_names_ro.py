@@ -43,7 +43,7 @@ def ask(part):
              "OPTIONAL { ?i rdfs:label ?en FILTER(lang(?en)='en') } }" % values)
     request = urllib.request.Request(
         "https://query.wikidata.org/sparql", urllib.parse.urlencode({"query": query}).encode(),
-        {"User-Agent": "Happen/1.0", "Accept": "application/sparql-results+json"})
+        {"User-Agent": "Sitos/1.0", "Accept": "application/sparql-results+json"})
     for attempt in (1, 2):
         try:
             rows = json.load(urllib.request.urlopen(request, timeout=20))["results"]["bindings"]

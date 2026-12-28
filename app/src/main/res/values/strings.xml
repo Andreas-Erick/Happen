@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name" translatable="false">Happen</string>
+    <string name="app_name" translatable="false">Sitos</string>
     <string name="accent_rotkohl">Red cabbage</string>
     <string name="accent_senf">Mustard</string>
     <string name="accent_gurke">Cucumber</string>
@@ -154,8 +154,8 @@
     <string name="maintain">Maintain</string>
     <string name="gain">Gain weight</string>
     <string name="pace">Change per week</string>
-    <string name="refuse_under18">Happen only suggests targets for adults. Please talk to a doctor.</string>
-    <string name="refuse_underweight">Your weight is already below the healthy range, so Happen won\'t suggest losing more.</string>
+    <string name="refuse_under18">Sitos only suggests targets for adults. Please talk to a doctor.</string>
+    <string name="refuse_underweight">Your weight is already below the healthy range, so Sitos won\'t suggest losing more.</string>
     <string name="refuse_fast">This pace is too fast for your weight. Choose at most %1$s kg a week.</string>
     <string name="target_limited">This pace would need less food than is sensible, so the target stops at a safe minimum.</string>
     <string name="use_target">Use %1$s kcal a day</string>
@@ -182,10 +182,10 @@
     <string name="saved_ok">Saved.</string>
     <string name="restored_ok">Backup restored.</string>
     <string name="file_failed">The file could not be read or written. Nothing was changed.</string>
-    <string name="not_a_backup">This is not a Happen backup, or the file is damaged. Nothing was changed.</string>
+    <string name="not_a_backup">This is not a Sitos backup, or the file is damaged. Nothing was changed.</string>
     <string name="sources">Data sources</string>
     <string name="sources_text">Generic foods: Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0, Deutsche Nährstoffdatenbank. Karlsruhe. DOI 10.25826/Data20251217-134202-0, licensed CC BY 4.0. Names and values were converted for this app.\n\nBranded products: Open Food Facts, available under the Open Database License (ODbL).\n\nReference values: EFSA, Dietary Reference Values for nutrients, summary report (2017).\n\nRomanian food names: Wikidata (CC0).\n\nUpper limits: EFSA, Overview on Tolerable Upper Intake Levels, version 11 (2025).\n\nWeight model: Hall et al., The Lancet 2011;378:826–837.</string>
-    <string name="not_medical">Happen gives estimates, not medical advice.</string>
+    <string name="not_medical">Sitos gives estimates, not medical advice.</string>
     <string name="widget_description">Calories left today, with a button to add food</string>
     <string name="widget_sample">1,146</string>
     <string name="delete_question">Delete permanently?</string>
@@ -284,7 +284,7 @@
     <string name="search_names_hint">Find this food under other names too, in any language. Its name stays the same.</string>
     <string name="search_names_field">Names, separated by commas</string>
     <string name="coaching_off_question">I\'m pregnant or breastfeeding, or have had an eating disorder</string>
-    <string name="coaching_off_text">Happen then suggests nothing about weight or calories. Your diary keeps working. The recommended amounts are for adults who are not pregnant or breastfeeding, so ask your doctor what is right for you.</string>
+    <string name="coaching_off_text">Sitos then suggests nothing about weight or calories. Your diary keeps working. The recommended amounts are for adults who are not pregnant or breastfeeding, so ask your doctor what is right for you.</string>
     <string name="coaching_is_off">Suggestions about weight and calories are off. You can change this in your profile.</string>
     <string name="manual_target_only">Set your own calorie target</string>
     <string name="goal_by_pace">By pace</string>
@@ -293,11 +293,11 @@
     <string name="goal_date">Reach it by %1$s</string>
     <string name="choose_goal_date">Choose a date</string>
     <string name="fill_goal">Enter your goal weight and choose a date.</string>
-    <string name="refuse_goal_underweight">This would be below the healthy range. For your height, Happen helps down to %1$s kg.</string>
+    <string name="refuse_goal_underweight">This would be below the healthy range. For your height, Sitos helps down to %1$s kg.</string>
     <string name="goal_not_below">To lose weight, the goal has to be below your weight now.</string>
     <string name="goal_not_above">To gain weight, the goal has to be above your weight now.</string>
     <string name="measured_basis">Based on about %1$s kcal that your body uses a day, worked out from your weight and diary.</string>
-    <string name="goal_out_of_reach">Happen can\'t find a safe way to this weight. Try a goal closer to your weight now.</string>
+    <string name="goal_out_of_reach">Sitos can\'t find a safe way to this weight. Try a goal closer to your weight now.</string>
     <string name="date_too_soon">That is too soon to be safe. The earliest realistic date is %1$s.</string>
     <string name="use_date">Use %1$s</string>
     <string name="goal_line">Goal: %1$s kg by %2$s</string>
@@ -311,7 +311,7 @@
     <string name="maintain_now">Maintain my weight</string>
     <string name="not_yet">Not yet</string>
     <string name="plateau">Your weight has stopped falling</string>
-    <string name="plateau_text">After four weeks this is more than water. The most common reason is food that wasn\'t logged, such as oil, drinks and tastes while cooking. If the diary is complete, your target may need a change. Happen suggests one when the data is clear.</string>
+    <string name="plateau_text">After four weeks this is more than water. The most common reason is food that wasn\'t logged, such as oil, drinks and tastes while cooking. If the diary is complete, your target may need a change. Sitos suggests one when the data is clear.</string>
     <string name="water">This is probably water</string>
     <string name="water_text">The scale has stood still for some days, but over four weeks you are still losing weight. No need to eat less.</string>
     <string name="s_vitamin_a">Vitamin A (retinol)</string>

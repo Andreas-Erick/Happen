@@ -53,10 +53,10 @@ data class Backup(
     fun encode(): String = ByteArrayOutputStream().also(::encodeTo).toByteArray().decodeToString()
 
     companion object {
-        const val APP = "happen"
+        const val APP = "happen" // the old app name, kept so that older backups can be restored
         const val FORMAT = 2
 
-        /** Null if the text is not a Happen backup this version can read. */
+        /** Null if the text is not a Sitos backup this version can read. */
         @OptIn(ExperimentalSerializationApi::class)
         fun decode(input: InputStream): Backup? {
             val backup = try {

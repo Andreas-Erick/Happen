@@ -45,8 +45,8 @@ object ErrorLog {
     @Synchronized
     fun shareIntent(context: Context): Intent? {
         val text = file?.takeIf { it.exists() }?.readText() ?: return null
-        val copy = File(File(context.cacheDir, "log").apply { mkdirs() }, "happen-errors.txt")
-        copy.writeText("Happen $version, Android ${Build.VERSION.RELEASE}, ${Build.MANUFACTURER} ${Build.MODEL}\n\n$text")
+        val copy = File(File(context.cacheDir, "log").apply { mkdirs() }, "sitos-errors.txt")
+        copy.writeText("Sitos $version, Android ${Build.VERSION.RELEASE}, ${Build.MANUFACTURER} ${Build.MODEL}\n\n$text")
         val uri = FileProvider.getUriForFile(context, "${context.packageName}.files", copy)
         val send = Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_STREAM, uri).addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         return Intent.createChooser(send, null)

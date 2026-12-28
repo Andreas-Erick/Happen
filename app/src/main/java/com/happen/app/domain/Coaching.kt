@@ -80,7 +80,7 @@ fun maintenanceEstimate(p: Profile): Int = (restingEnergy(p) * p.activity.factor
 fun fastestPace(weightKg: Float, direction: Direction = Direction.LOSE) = 0.0005f +
     if (direction == Direction.GAIN) weightKg * MAX_WEEKLY_GAIN else (weightKg * MAX_WEEKLY_LOSS).coerceAtMost(MAX_WEEKLY_LOSS_KG)
 
-/** The lowest Goal Weight Happen helps to reach. */
+/** The lowest Goal Weight Sitos helps to reach. */
 fun lowestGoalWeight(heightCm: Float): Float = HEALTHY_BMI * (heightCm / 100f).let { it * it }
 
 fun checkGoal(p: Profile, goal: Goal): Refusal? = when {

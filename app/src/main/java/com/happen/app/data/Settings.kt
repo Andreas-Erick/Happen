@@ -53,7 +53,7 @@ data class Settings(
         if (direction == Direction.MAINTAIN || goalWeight == null || goalDate == null) null else GoalWeight(goalWeight, goalDate), goalSince,
     )
 
-    /** True while Happen helps to lose weight. */
+    /** True while Sitos helps to lose weight. */
     val losing get() = direction == Direction.LOSE && !coachingOff
 
     fun model(provider: Provider) = models[provider] ?: AiModels.DEFAULTS.getValue(provider)
