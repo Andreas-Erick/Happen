@@ -79,6 +79,10 @@ _Avoid_: Target weight, ideal weight
 The Day by which the Goal Weight should be reached.
 _Avoid_: Deadline
 
+**Kept Weight**:
+The body weight a person wants to stay at while the Goal is to maintain, remembered from when maintaining started.
+_Avoid_: Goal Weight, ideal weight
+
 **Target**:
 The amount of energy or of a Nutrient to aim for in a Day.
 _Avoid_: Goal, budget, limit

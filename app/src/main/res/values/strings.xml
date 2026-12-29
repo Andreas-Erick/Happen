@@ -273,6 +273,9 @@
     <string name="gap_line">%1$s: %2$s of the target</string>
     <string name="gap_foods">Your foods that contain it: %1$s</string>
     <string name="protein_losing">Higher while you lose weight, because protein helps to keep muscle. With kidney disease, ask your doctor first.</string>
+    <string name="protein_training">Higher because you do strength training, to help you build and keep muscle. With kidney disease, ask your doctor first.</string>
+    <string name="strength_training">I do strength training</string>
+    <string name="strength_training_hint">Raises your protein target to about 1.6 g per kg of body weight, for every goal. With kidney disease, ask your doctor first.</string>
     <string name="was_everything">Was this everything?</string>
     <string name="was_everything_why">Incomplete days are left out of averages and suggestions.</string>
     <string name="something_missing">Something is missing</string>
@@ -310,6 +313,10 @@
     <string name="goal_reached_text">To stay there, about %1$s kcal a day should fit.</string>
     <string name="maintain_now">Maintain my weight</string>
     <string name="not_yet">Not yet</string>
+    <string name="regained">Your weight has gone up</string>
+    <string name="regained_text">Your weight trend is %1$s kg above the %2$s kg you wanted to keep.</string>
+    <string name="plan_way_back">Plan the way back</string>
+    <string name="keep_new_weight">Keep my new weight</string>
     <string name="plateau">Your weight has stopped falling</string>
     <string name="plateau_text">After four weeks this is more than water. The most common reason is food that wasn\'t logged, such as oil, drinks and tastes while cooking. If the diary is complete, your target may need a change. Sitos suggests one when the data is clear.</string>
     <string name="water">This is probably water</string>

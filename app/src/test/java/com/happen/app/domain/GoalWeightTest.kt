@@ -12,6 +12,20 @@ class GoalWeightTest {
     private val intake = (0L..27L).associate { today - 27 + it to 2928 }
     private fun ask(goal: Goal, target: Int, weights: List<WeighIn> = weights(90.0)) = propose(man, goal, target, weights, intake, today)
 
+    @Test fun aRegainIsMentionedFromTwoKgAboveTheKeptWeight() {
+        assertEquals(2f, regained(man, 88f, weights(90.0), today)!!, 0.01f)
+        assertNull(regained(man, 88.1f, weights(90.0), today)); assertNull(regained(man, 95f, weights(90.0), today))
+    }
+    @Test fun aHeavyMorningIsNotARegain() {
+        assertNull(regained(man, 88f, weights(88.0).dropLast(1) + WeighIn(today, 92f), today))
+        assertNull(regained(man, 88f, listOf(WeighIn(today - 90, 88f), WeighIn(today, 91f)), today)) // the trend is all but the last weigh-in here
+    }
+    @Test fun oldWeighInsSayNothingAboutARegain() = assertNull(regained(man, 80f, weights(90.0), today + 30))
+    @Test fun noWayBackToAnUnhealthyWeightIsSuggested() {
+        assertNull(regained(man.copy(weightKg = 62f), 59f, weights(62.0), today)) // BMI 18.5 is 59.94 kg
+        assertNull(regained(man.copy(age = 17), 80f, weights(90.0), today)); assertNull(regained(man, 80f, emptyList(), today))
+    }
+
     @Test fun aDateGivesATarget() {
         assertEquals(2928, maintenanceEstimate(man))
         assertEquals(DatePlan(2276, today + 120), datePlan(man, GoalWeight(80f, today + 182), today))

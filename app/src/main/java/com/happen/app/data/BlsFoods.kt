@@ -18,9 +18,9 @@ class BlsName(val code: String, val name: SearchName)
 class BlsFoods(context: Context, scope: CoroutineScope) {
     private val db = scope.async(Dispatchers.IO) {
         val file = File(context.noBackupFilesDir, "bls-4.0.db") // a rebuilt bls.db needs a new name, or installed apps keep the old one
-        if (!file.exists()) {
+        if (file.length() == 0L) { // missing, or left empty by a phone that went off before the copy was on disk
             val partial = File(file.path + ".partial")
-            context.assets.open("bls.db").use { input -> partial.outputStream().use(input::copyTo) }
+            context.assets.open("bls.db").use { input -> partial.outputStream().use { input.copyTo(it); it.fd.sync() } }
             check(partial.renameTo(file)) { "Could not install the BLS data" }
         }
         SQLiteDatabase.openDatabase(file.path, null, SQLiteDatabase.OPEN_READONLY)

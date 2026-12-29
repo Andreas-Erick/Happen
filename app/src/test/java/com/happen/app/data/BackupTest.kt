@@ -33,7 +33,7 @@ class BackupTest {
     private val taken = SupplementEntry(1, 20000, 490, 5, "Multi", DoseUnit.CAPSULE, 2f, stated, stated.toAmounts())
     @Test fun supplementsSurviveTheRoundTrip() {
         val full = backup.copy(supplements = listOf(Supplement(5, "Multi", DoseUnit.CAPSULE, 2f, 2f, stated, 0b11)), supplementEntries = listOf(taken), dayMarks = listOf(DayMark(20000, false)),
-            settings = Settings(goalWeight = 75f, goalDate = 20500, goalSince = 20000, coachingOff = true))
+            settings = Settings(goalWeight = 75f, goalDate = 20500, goalSince = 20000, coachingOff = true, strengthTraining = true, keptWeight = 72f))
         val b = Backup.decode(full.encode())!!
         assertEquals(full.supplements, b.supplements); assertEquals(full.dayMarks, b.dayMarks); assertEquals(full.settings, b.settings)
         assertEquals(stated, b.supplementEntries.single().amounts); assertEquals(10f, b.supplementEntries.single().nutrients[Nutrient.ZINC])
@@ -41,6 +41,8 @@ class BackupTest {
             assertNull("$it", Backup.decode(full.copy(supplementEntries = listOf(it)).encode()))
         }
     }
+    @Test fun anImpossibleKeptWeightIsDropped() =
+        assertNull(Backup.decode(backup.copy(settings = Settings(keptWeight = -1f)).encode())!!.settings.keptWeight)
     @Test fun csvListsSupplementsAsTheirOwnRows() {
         val info = listOf(NutrientInfo(Nutrient.ZINC, "", "Zinc", "mg", "", ""))
         val rows = csv(listOf(entry), info, listOf(taken)).lines()

@@ -25,6 +25,11 @@ class TrendStateTest {
         assertNull(proposal); assertNull(signal); assertNull(expected); assertNull(observed)
         assertEquals(2600, target); assertEquals(90f, profile!!.weightKg, 0f)
     }
+    @Test fun aRegainOnlyCountsWhileMaintaining() {
+        val keeping = losing.copy(direction = Direction.MAINTAIN, keptWeight = 87f)
+        assertEquals(3f, state(keeping).regained!!, 0.01f); assertNull(state(keeping.copy(keptWeight = null)).regained)
+        assertNull(state(keeping.copy(direction = Direction.LOSE)).regained); assertNull(state(keeping.copy(coachingOff = true)).regained)
+    }
     @Test fun keepingTheTargetSilencesTheProposalOnly() {
         val kept = state(losing.copy(adjustmentSnoozedUntil = today + 1))
         assertNull(kept.proposal); assertEquals(WeightSignal.PLATEAU, kept.signal)

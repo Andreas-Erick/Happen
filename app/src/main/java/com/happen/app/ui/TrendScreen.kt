@@ -43,7 +43,7 @@ private const val CHART_DAYS = 90
 private fun kg(value: Float) = formatNumber(value, locale(), 1)
 
 @Composable
-fun TrendScreen(vm: HappenViewModel, onGoal: () -> Unit) {
+fun TrendScreen(vm: HappenViewModel, onGoal: () -> Unit, onWayBack: () -> Unit) {
     val state = vm.trend.collectAsState().value ?: return
     val settings = vm.settings.collectAsState().value ?: return
     var text by rememberSaveable { mutableStateOf("") }
@@ -62,6 +62,18 @@ fun TrendScreen(vm: HappenViewModel, onGoal: () -> Unit) {
             Column {
                 Text(stringResource(R.string.tab_trend), Modifier.padding(start = 6.dp).semantics { heading() }, fontSize = 24.sp, fontWeight = FontWeight.Bold)
                 Reveal(state.proposal) { Box(Modifier.padding(top = 10.dp)) { ProposalCard(vm, it) } }
+            }
+        }
+        state.regained?.let { above ->
+            item {
+                Card {
+                    Heading(stringResource(R.string.regained))
+                    Text(stringResource(R.string.regained_text, kg(above), kg(settings.keptWeight ?: return@Card)), Modifier.padding(vertical = 8.dp))
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Button(onWayBack) { Text(stringResource(R.string.plan_way_back)) }
+                        OutlinedButton({ vm.keepWeight(trend.last().kg) }) { Text(stringResource(R.string.keep_new_weight)) }
+                    }
+                }
             }
         }
         state.signal?.let { signal ->

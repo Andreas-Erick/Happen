@@ -272,6 +272,9 @@
     <string name="gap_line">%1$s: %2$s vom Ziel</string>
     <string name="gap_foods">Quellen unter deinen Lebensmitteln: %1$s</string>
     <string name="protein_losing">Höher, während du abnimmst, weil Eiweiß hilft, Muskeln zu erhalten. Frag bei einer Nierenerkrankung zuerst in der Arztpraxis nach.</string>
+    <string name="protein_training">Höher, weil du Krafttraining machst. Das hilft, Muskeln aufzubauen und zu erhalten. Frag bei einer Nierenerkrankung zuerst in der Arztpraxis nach.</string>
+    <string name="strength_training">Ich mache Krafttraining</string>
+    <string name="strength_training_hint">Erhöht dein Eiweißziel bei jedem Gewichtsziel auf etwa 1,6 g pro kg Körpergewicht. Frag bei einer Nierenerkrankung zuerst in der Arztpraxis nach.</string>
     <string name="was_everything">War das alles?</string>
     <string name="was_everything_why">Unvollständige Tage zählen nicht für Durchschnitte und Vorschläge.</string>
     <string name="something_missing">Da fehlt etwas</string>
@@ -309,6 +312,10 @@
     <string name="goal_reached_text">Um es zu halten, passen etwa %1$s kcal am Tag.</string>
     <string name="maintain_now">Gewicht halten</string>
     <string name="not_yet">Noch nicht</string>
+    <string name="regained">Dein Gewicht ist gestiegen</string>
+    <string name="regained_text">Dein Gewichtstrend liegt %1$s kg über den %2$s kg, die du halten wolltest.</string>
+    <string name="plan_way_back">Rückweg planen</string>
+    <string name="keep_new_weight">Neues Gewicht halten</string>
     <string name="plateau">Dein Gewicht sinkt nicht mehr</string>
     <string name="plateau_text">Nach vier Wochen ist das mehr als Wasser. Am häufigsten fehlt etwas im Tagebuch, etwa Öl, Getränke oder Probieren beim Kochen. Ist das Tagebuch vollständig, muss vielleicht dein Tagesziel angepasst werden. Sitos schlägt das vor, sobald die Daten klar genug sind.</string>
     <string name="water">Das ist wahrscheinlich Wasser</string>

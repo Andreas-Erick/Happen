@@ -8,15 +8,17 @@ private const val KCAL_PER_MJ = 238.83f
  * Zinc uses the lowest phytate level (300 mg a day). Nutrients without an EFSA value there are left out.
  * Fluoride for men is EFSA's newer safe level of 3.3 mg, which the 3.4 mg from 2017 would exceed.
  * While [losing] weight, more protein spares muscle: 1.4 g per kg, from 1.2 to 1.6 in studies (Wycherley 2012),
- * counted for the weight at BMI 25 if that is lower.
+ * counted for the weight at BMI 25 if that is lower. With strength [training] it is 1.6 g per kg for every Goal, above which
+ * small trials found no clear benefit (Kanaan 2025, Schild 2026).
  */
-fun references(profile: Profile, energyTarget: Int, losing: Boolean = false): Map<Int, Float> {
+fun references(profile: Profile, energyTarget: Int, losing: Boolean = false, training: Boolean = false): Map<Int, Float> {
     if (profile.age < 18) return emptyMap()
     val male = profile.sex == Sex.MALE
     fun bySex(m: Float, f: Float) = if (male) m else f
     val mj = energyTarget / KCAL_PER_MJ
+    val healthyWeight = minOf(profile.weightKg, profile.weightKg * 25f / profile.bmi)
     return mapOf(
-        Nutrient.PROTEIN to if (losing) 1.4f * minOf(profile.weightKg, profile.weightKg * 25f / profile.bmi) else 0.83f * profile.weightKg,
+        Nutrient.PROTEIN to if (training) 1.6f * healthyWeight else if (losing) 1.4f * healthyWeight else 0.83f * profile.weightKg,
         Nutrient.FIBRE to 25f,
         Nutrient.LINOLEIC to 0.04f * energyTarget / 9f,
         Nutrient.ALA to 0.005f * energyTarget / 9f,

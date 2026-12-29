@@ -108,6 +108,7 @@ private fun Settings.cleaned() = copy(
     heightCm = heightCm?.takeIf { it in 80f..260f },
     goalWeight = goalWeight?.takeIf { it in 20f..400f },
     goalDate = goalDate?.takeIf { it in DAYS },
+    keptWeight = keptWeight?.takeIf { it in 20f..400f },
     ownTargets = ownTargets.filter { (n, value) -> (n in 0 until Nutrient.COUNT || n == Nutrient.EPA_DHA) && value >= 0 },
 )
 

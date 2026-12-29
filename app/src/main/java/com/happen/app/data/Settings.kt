@@ -47,6 +47,9 @@ data class Settings(
     val goalSince: Long = 0,
     /** Set during pregnancy, breastfeeding or with an eating disorder. Nothing about weight is suggested then. */
     val coachingOff: Boolean = false,
+    val strengthTraining: Boolean = false,
+    /** The Kept Weight, while the Goal is to maintain. */
+    val keptWeight: Float? = null,
 ) {
     val goal get() = Goal(
         direction, if (direction == Direction.MAINTAIN) 0f else kgPerWeek,
@@ -55,6 +58,12 @@ data class Settings(
 
     /** True while Sitos helps to lose weight. */
     val losing get() = direction == Direction.LOSE && !coachingOff
+
+    /** True while the protein Target allows for strength training. */
+    val training get() = strengthTraining && !coachingOff
+
+    /** Remembers [kg] when maintaining starts, and forgets it when it ends. */
+    fun keeping(kg: Float?) = copy(keptWeight = if (direction == Direction.MAINTAIN && !coachingOff) keptWeight ?: kg else null)
 
     fun model(provider: Provider) = models[provider] ?: AiModels.DEFAULTS.getValue(provider)
 

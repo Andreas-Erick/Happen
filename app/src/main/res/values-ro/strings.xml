@@ -272,6 +272,9 @@
     <string name="gap_line">%1$s: %2$s din țintă</string>
     <string name="gap_foods">Surse dintre alimentele tale: %1$s</string>
     <string name="protein_losing">Mai mare cât timp slăbești, pentru că proteinele ajută la păstrarea mușchilor. Dacă ai o boală de rinichi, întreabă întâi medicul.</string>
+    <string name="protein_training">Mai mare pentru că faci antrenamente de forță, ca să te ajute să construiești și să păstrezi mușchii. Dacă ai o boală de rinichi, întreabă întâi medicul.</string>
+    <string name="strength_training">Fac antrenamente de forță</string>
+    <string name="strength_training_hint">Crește ținta de proteine la circa 1,6 g pe kg de greutate corporală, pentru orice obiectiv. Dacă ai o boală de rinichi, întreabă întâi medicul.</string>
     <string name="was_everything">A fost tot?</string>
     <string name="was_everything_why">Zilele incomplete nu se iau în calcul la medii și sugestii.</string>
     <string name="something_missing">Lipsește ceva</string>
@@ -309,6 +312,10 @@
     <string name="goal_reached_text">Ca să o păstrezi, ar trebui să fie potrivite cam %1$s kcal pe zi.</string>
     <string name="maintain_now">Îmi păstrez greutatea</string>
     <string name="not_yet">Încă nu</string>
+    <string name="regained">Greutatea ta a crescut</string>
+    <string name="regained_text">Tendința greutății tale este cu %1$s kg peste cele %2$s kg pe care voiai să le păstrezi.</string>
+    <string name="plan_way_back">Planifică revenirea</string>
+    <string name="keep_new_weight">Păstrează noua greutate</string>
     <string name="plateau">Greutatea ta nu mai scade</string>
     <string name="plateau_text">După patru săptămâni, este mai mult decât apă. Cel mai des lipsește ceva din jurnal, de exemplu uleiul, băuturile sau ce guști când gătești. Dacă jurnalul este complet, poate că ținta ta trebuie schimbată. Sitos îți sugerează asta când datele sunt destul de clare.</string>
     <string name="water">Probabil este doar apă</string>

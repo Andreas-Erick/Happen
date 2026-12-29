@@ -15,6 +15,8 @@ The diary in the screenshots is made up.
 - **Supplement labels** are read the same way, from up to four photos of a pack.
 - **Supplements** count towards the nutrients.
 - **Weight goals** can have a date. Suggestions only apply when accepted.
+- **After the goal,** the Trend screen says when the weight trend is 2 kg above the weight you wanted to keep.
+- **Strength training** can be switched on for a higher protein target.
 
 ## Goals and non-goals
 
@@ -119,6 +121,7 @@ Its line numbers only make sense with the `mapping.txt` of the same build. Each 
 - EFSA, Overview on Tolerable Upper Intake Levels, version 11 (2025)
 - Wikidata, CC0 (Romanian food names)
 - Hall et al., The Lancet 2011;378:826–837 (weight model)
+- Kanaan et al., European Journal of Clinical Nutrition 2025, and Schild et al., Journal of Science and Medicine in Sport 2026 (protein with strength training)
 
 ## License
 

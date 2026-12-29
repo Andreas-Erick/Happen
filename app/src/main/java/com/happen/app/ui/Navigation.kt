@@ -43,7 +43,7 @@ fun HappenNavigation(vm: HappenViewModel, openAdd: MutableStateFlow<Boolean>) {
             popExitTransition = { slideOutOfContainer(SlideDirection.End, tween(200)) { it / 12 } + fadeOut(tween(160)) },
         ) {
             composable("home") {
-                Home(vm, { add(it) }, { id -> go("entry/$id") }, { go("settings") }, { go("goal") }, { if (vm.supplements.value.isEmpty()) editSupplement(0) else go("supplements") })
+                Home(vm, { add(it) }, { id -> go("entry/$id") }, { go("settings") }, { go("goal/false") }, { go("goal/true") }, { if (vm.supplements.value.isEmpty()) editSupplement(0) else go("supplements") })
             }
             composable("add/{pick}", listOf(navArgument("pick") { type = NavType.BoolType })) {
                 val pick = it.arguments!!.getBoolean("pick")
@@ -115,8 +115,10 @@ fun HappenNavigation(vm: HappenViewModel, openAdd: MutableStateFlow<Boolean>) {
                 val supplement = remember(all == null) { all?.find { s -> s.id == id } }
                 if (all != null) SupplementEditor(vm, supplement, ::back, { go("settings") }, ::back)
             }
-            composable("settings") { SettingsScreen(vm, ::back) { go("goal") } }
-            composable("goal") { GoalScreen(vm, ::back) }
+            composable("settings") { SettingsScreen(vm, ::back) { go("goal/false") } }
+            composable("goal/{wayBack}", listOf(navArgument("wayBack") { type = NavType.BoolType })) {
+                GoalScreen(vm, it.arguments!!.getBoolean("wayBack"), ::back)
+            }
         }
     }
     LaunchedEffect(add) {
@@ -129,7 +131,7 @@ fun HappenNavigation(vm: HappenViewModel, openAdd: MutableStateFlow<Boolean>) {
 private fun Leave(nav: NavHostController) = LaunchedEffect(Unit) { nav.popBackStack() }
 
 @Composable
-private fun Home(vm: HappenViewModel, onAdd: (MealSlot) -> Unit, onEntry: (Long) -> Unit, onSettings: () -> Unit, onGoal: () -> Unit, onSupplements: () -> Unit) {
+private fun Home(vm: HappenViewModel, onAdd: (MealSlot) -> Unit, onEntry: (Long) -> Unit, onSettings: () -> Unit, onGoal: () -> Unit, onWayBack: () -> Unit, onSupplements: () -> Unit) {
     var tab by rememberSaveable { mutableIntStateOf(0) }
     val tabs = listOf(R.string.tab_day to Icons.Rounded.Today, R.string.tab_nutrients to Icons.Rounded.Spa, R.string.tab_trend to Icons.AutoMirrored.Rounded.TrendingUp)
     Scaffold(
@@ -148,7 +150,7 @@ private fun Home(vm: HappenViewModel, onAdd: (MealSlot) -> Unit, onEntry: (Long)
         },
     ) { padding ->
         Box(Modifier.padding(padding)) {
-            when (tab) { 0 -> DayScreen(vm, onAdd, onEntry, onSettings, onGoal, onSupplements); 1 -> NutrientsScreen(vm, onGoal); else -> TrendScreen(vm, onGoal) }
+            when (tab) { 0 -> DayScreen(vm, onAdd, onEntry, onSettings, onGoal, onSupplements); 1 -> NutrientsScreen(vm, onGoal); else -> TrendScreen(vm, onGoal, onWayBack) }
         }
     }
 }

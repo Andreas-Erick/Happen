@@ -67,7 +67,7 @@ fun NutrientsScreen(vm: HappenViewModel, onGoal: () -> Unit) {
         val supplements = total(added, n).known?.div(takenDays)
         return food.copy(known = food.known?.div(days)).plus(supplements) to supplements
     }
-    val reference = trend.profile?.let { references(it, state.target ?: maintenanceEstimate(it), settings.losing) }.orEmpty()
+    val reference = trend.profile?.let { references(it, state.target ?: maintenanceEstimate(it), settings.losing, settings.training) }.orEmpty()
     fun target(n: Int) = settings.ownTargets[n] ?: if (n == Nutrient.KCAL) state.target?.toFloat() else reference[n]
     val byPosition = info.associateBy { it.position } + (Nutrient.EPA_DHA to EPA_DHA_INFO)
     val editing = editingPosition?.let { byPosition[it] }
@@ -136,7 +136,7 @@ fun NutrientsScreen(vm: HappenViewModel, onGoal: () -> Unit) {
         AlertDialog({ editingPosition = null }, title = { Text(i.name()) }, text = {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(stringResource(R.string.own_target_hint))
-                if (i.position == Nutrient.PROTEIN && settings.losing) Muted(stringResource(R.string.protein_losing))
+                if (i.position == Nutrient.PROTEIN && (settings.training || settings.losing)) Muted(stringResource(if (settings.training) R.string.protein_training else R.string.protein_losing))
                 NumberField(text, { text = it }, stringResource(R.string.own_target), unit = i.unit)
             }
         }, confirmButton = {

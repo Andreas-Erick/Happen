@@ -30,6 +30,8 @@ data class TrendState(
     val observed: Int?,
     val expected: LongRange?,
     val signal: WeightSignal?,
+    /** Kg above the Kept Weight, once it is enough to mention. */
+    val regained: Float?,
 )
 
 /** The Supplements to show on a Day: those due, and everything taken. */
@@ -71,6 +73,7 @@ internal fun trendState(s: Settings, weights: List<Weight>, entries: List<Entry>
         target?.kcal, measured != null, measured ?: coached?.let { observedMaintenance(it, weighIns, intake, today) },
         coached?.let { expectedDates(it, s.goal, weighIns, today) },
         if (coached == null || target == null) null else weightSignal(coached, s.goal, target.kcal, weighIns, today),
+        s.keptWeight?.takeIf { s.direction == Direction.MAINTAIN }?.let { kept -> coached?.let { regained(it, kept, weighIns, today) } },
     )
 }
 
@@ -127,7 +130,7 @@ class HappenViewModel @JvmOverloads constructor(
             val complete = dailyIntake(entries, incomplete).let { plausibleDays(it) { kcal -> kcal } }.keys
             val days = entries.filter { it.day in complete }.groupBy({ it.day }, { it.nutrients })
             val added = taken.filter { it.day in complete }.map { it.nutrients }
-            val reference = references(profile, trend.target ?: maintenanceEstimate(profile), s.losing) + s.ownTargets.filterKeys { it != Nutrient.KCAL }
+            val reference = references(profile, trend.target ?: maintenanceEstimate(profile), s.losing, s.training) + s.ownTargets.filterKeys { it != Nutrient.KCAL }
             val foods = dao.recentFoods().first()
             nutrientGaps(days, { n -> total(added, n).known?.div(days.size) }, reference.filterKeys { it in GAP_NUTRIENTS }).map { gap ->
                 fun usually(f: Food) = (f.per100[gap.nutrient] ?: 0f) * (f.lastAmount ?: 0f) / 100
@@ -238,8 +241,10 @@ class HappenViewModel @JvmOverloads constructor(
     /** The Goal Weight is reached, so from now on the Goal is to keep it. */
     fun accept(p: GoalReached) = launch {
         dao.save(Target(today(), p.maintenance.coerceAtLeast(lowestTarget(repo.store.settings.first().sex ?: Sex.FEMALE))))
-        repo.store.update { it.copy(direction = Direction.MAINTAIN, goalWeight = null, goalDate = null, goalSince = today()) }
+        repo.store.update { it.copy(direction = Direction.MAINTAIN, keptWeight = it.goalWeight, goalWeight = null, goalDate = null, goalSince = today()) }
     }
+    /** The person is fine with the [trend] as it is now. */
+    fun keepWeight(trend: Float) = update { it.copy(keptWeight = trend) }
     fun keepTarget() = update { it.copy(adjustmentSnoozedUntil = today() + if (it.goal.weight == null) 7 else 14) }
 
     fun mark(day: Long, complete: Boolean) = launch { dao.save(DayMark(day, complete)) }

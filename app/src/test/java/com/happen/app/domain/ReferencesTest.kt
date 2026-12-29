@@ -32,6 +32,10 @@ class ReferencesTest {
         assertEquals(112f, references(man, 2000, losing = true)[Nutrient.PROTEIN]!!, 0.01f) // 1.4 * 80
         assertEquals(113.4f, references(man.copy(weightKg = 120f), 2000, losing = true)[Nutrient.PROTEIN]!!, 0.01f) // BMI 25 is 81 kg
     }
+    @Test fun strengthTrainingRaisesProteinForEveryGoal() {
+        listOf(true, false).forEach { assertEquals(128f, references(man, 2000, losing = it, training = true)[Nutrient.PROTEIN]!!, 0.01f) } // 1.6 * 80
+        assertEquals(129.6f, references(man.copy(weightKg = 120f), 2000, training = true)[Nutrient.PROTEIN]!!, 0.01f) // BMI 25 is 81 kg
+    }
     @Test fun noneForChildren() = assertTrue(references(man.copy(age = 17), 2000).isEmpty())
 
     @Test fun theOtherReferencesUseBlsUnitsToo() {

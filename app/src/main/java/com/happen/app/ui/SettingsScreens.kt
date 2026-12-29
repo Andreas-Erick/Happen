@@ -248,9 +248,10 @@ private fun UseTarget(target: Int, onUse: () -> Unit) {
     Muted(stringResource(R.string.use_saves), Modifier.padding(top = 8.dp))
 }
 
+/** With [wayBack] the form starts with the plan to return to the Kept Weight. Only the date is left to choose. */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun GoalScreen(vm: HappenViewModel, onBack: () -> Unit) {
+fun GoalScreen(vm: HappenViewModel, wayBack: Boolean = false, onBack: () -> Unit) {
     val s = vm.settings.collectAsState().value ?: return
     val trend = vm.trend.collectAsState().value ?: return
     val year = LocalDate.now().year
@@ -268,17 +269,18 @@ fun GoalScreen(vm: HappenViewModel, onBack: () -> Unit) {
     var sex by rememberSaveable { mutableStateOf(s.sex) }
     var postmenopausal by rememberSaveable { mutableStateOf(s.postmenopausal) }
     var activity by rememberSaveable { mutableStateOf(s.activity) }
-    var direction by rememberSaveable { mutableStateOf(s.direction) }
-    var byDate by rememberSaveable { mutableStateOf(s.goalWeight != null) }
-    val goalStart = editable(s.goalWeight)
+    var training by rememberSaveable { mutableStateOf(s.strengthTraining) }
+    var direction by rememberSaveable { mutableStateOf(if (wayBack) Direction.LOSE else s.direction) }
+    var byDate by rememberSaveable { mutableStateOf(wayBack || s.goalWeight != null) }
+    val goalStart = editable(if (wayBack) s.keptWeight?.let { Math.round(it * 10) / 10f } else s.goalWeight)
     var goalKg by rememberSaveable { mutableStateOf(goalStart) }
-    var goalDate by rememberSaveable { mutableStateOf(s.goalDate) }
+    var goalDate by rememberSaveable { mutableStateOf(s.goalDate.takeUnless { wayBack }) }
     var coachingOff by rememberSaveable { mutableStateOf(s.coachingOff) }
     var choosingDate by rememberSaveable { mutableStateOf(false) }
 
     val birthYear = birth.toIntOrNull()?.takeIf { it in year - 120..year }
     val kg = parseNumber(weight)?.takeIf { it in 20f..400f }
-    val edited = s.copy(sex = sex, postmenopausal = postmenopausal, activity = activity, direction = direction, birthYear = birthYear, heightCm = parseNumber(height)?.takeIf { it in 80f..260f }, kgPerWeek = parseNumber(pace) ?: 0f, coachingOff = coachingOff,
+    val edited = s.copy(sex = sex, postmenopausal = postmenopausal, activity = activity, direction = direction, birthYear = birthYear, heightCm = parseNumber(height)?.takeIf { it in 80f..260f }, kgPerWeek = parseNumber(pace) ?: 0f, coachingOff = coachingOff, strengthTraining = training,
         goalWeight = if (byDate) parseNumber(goalKg)?.takeIf { it in 20f..400f } else null, goalDate = if (byDate) goalDate else null)
     val waiting = direction != Direction.MAINTAIN && if (byDate) edited.goal.weight == null else edited.kgPerWeek <= 0
     val profile = edited.profile(kg, year)
@@ -290,7 +292,7 @@ fun GoalScreen(vm: HappenViewModel, onBack: () -> Unit) {
     fun use(target: Int?) {
         val since = if (edited.goal == s.goal) s.goalSince else today()
         vm.launch {
-            vm.repo.store.update { edited.copy(ownTargets = it.ownTargets, accent = it.accent, goalSince = since) }
+            vm.repo.store.update { edited.copy(ownTargets = it.ownTargets, accent = it.accent, goalSince = since).keeping(kg) }
             if (kg != null && weight != weightStart) vm.repo.dao.save(Weight(today(), kg))
         }
         if (target != null) vm.setTarget(target)
@@ -316,6 +318,10 @@ fun GoalScreen(vm: HappenViewModel, onBack: () -> Unit) {
                     Activity.ACTIVE -> R.string.activity_active; Activity.VERY_ACTIVE -> R.string.activity_very
                 })
             }) { activity = it }
+            if (!coachingOff) {
+                SwitchRow(stringResource(R.string.strength_training), training) { training = it }
+                Muted(stringResource(R.string.strength_training_hint))
+            }
         }
         if (coachingOff) Card {
             Text(stringResource(R.string.coaching_off_text), Modifier.padding(bottom = 10.dp))

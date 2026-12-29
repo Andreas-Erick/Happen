@@ -68,6 +68,9 @@ private const val LATEST_PLAN_DAYS = 5 * 365.0
 private const val WIDEST_RANGE_DAYS = 120
 /** Day-to-day scatter in kg is never taken to be smaller, so a lucky run of weigh-ins does not look certain. */
 private const val MIN_SCATTER = 0.3
+private const val REGAIN_KG = 2f
+private const val REGAIN_DAYS = 21
+private const val REGAIN_WEIGH_INS = 3
 
 fun lowestTarget(sex: Sex) = if (sex == Sex.MALE) 1500 else 1200
 
@@ -220,6 +223,14 @@ fun expectedDates(p: Profile, goal: Goal, weighIns: List<WeighIn>, today: Long):
     val first = model.daysAt(pace + 2 * line.error, toLose) ?: return null
     val last = model.daysAt(pace - 2 * line.error, toLose) ?: return null
     return if (last - first > WIDEST_RANGE_DAYS) null else today + first.toLong()..today + ceil(last).toLong()
+}
+
+/** How many kg the Weight Trend is above the Kept Weight, or null while that is not worth mentioning. */
+fun regained(p: Profile, kept: Float, weighIns: List<WeighIn>, today: Long): Float? {
+    if (p.age < 18 || kept < lowestGoalWeight(p.heightCm)) return null
+    // after a long break the trend is little more than the last weigh-in, which may be a heavy morning
+    if (weighIns.count { it.day > today - REGAIN_DAYS } < REGAIN_WEIGH_INS) return null
+    return (weightTrend(weighIns).last().kg - kept).takeIf { it >= REGAIN_KG }
 }
 
 /** Tells a real standstill from water, and says nothing while the data allows both. */
